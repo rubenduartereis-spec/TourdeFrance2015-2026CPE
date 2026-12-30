@@ -1,0 +1,3 @@
+alternative,riders,r_flat,r_hilly,r_mountain,r_itt,max_abs_diff,profile_changed,profile_changed_pct
+legacy,522,0.99,0.9416,0.9961,0.9994,0.1731,29,5.56
+wikipedia,522,1.0,0.9937,0.998,0.9999,0.0566,5,0.96

@@ -1,0 +1,253 @@
+year,stage,winner,winner_team,yellow,green,polka,white,start,end
+2015,1,Rohan Dennis,BMC Racing Team,Rohan Dennis,Tony Martin,,Tom Dumoulin,Utrecht,Utrecht
+2015,2,André Greipel,Lotto-Soudal,Fabian Cancellara,André Greipel,,Tom Dumoulin,Utrecht,Zeeland
+2015,3,Joaquim Rodriguez,Team Katusha,Chris Froome,André Greipel,Joaquim Rodriguez,Peter Sagan,Antwerp,Huy
+2015,4,Tony Martin,Etixx-Quick Step,Tony Martin,André Greipel,Joaquim Rodriguez,Peter Sagan,Seraing,Cambrai
+2015,5,André Greipel,Lotto-Soudal,Tony Martin,André Greipel,Joaquim Rodriguez,Peter Sagan,Arras,Amiens
+2015,6,Zdenek Stybar,Etixx-Quick Step,Tony Martin,André Greipel,Daniel Teklehaimanot,Peter Sagan,Abbeville,Le Havre
+2015,7,Mark Cavendish,Etixx-Quick Step,Chris Froome,André Greipel,Daniel Teklehaimanot,Peter Sagan,Livarot,Fougères
+2015,8,Alexis Vuillermoz,AG2R La Mondiale,Chris Froome,Peter Sagan,Daniel Teklehaimanot,Warren Barguil,Rennes,Mûr-de-Bretagne
+2015,9,BMC Racing Team,,Chris Froome,Peter Sagan,Daniel Teklehaimanot,Nairo Quintana,Vannes,Plumelec
+2015,10,Chris Froome,Team Sky,Chris Froome,André Greipel,Richie Porte,Nairo Quintana,Tarbes,La Pierre-Saint-Martin
+2015,11,Rafal Majka,Tinkoff-Saxo,Chris Froome,Peter Sagan,Richie Porte,Nairo Quintana,Pau,Cauterets
+2015,12,Joaquim Rodriguez,Team Katusha,Chris Froome,Peter Sagan,Joaquim Rodriguez,Nairo Quintana,Lannemezan,Plateau de Beille
+2015,13,Greg Van Avermaet,BMC Racing Team,Chris Froome,Peter Sagan,Joaquim Rodriguez,Nairo Quintana,Muret,Rodez
+2015,14,Steve Cummings,MTN-Qhubeka,Chris Froome,Peter Sagan,Joaquim Rodriguez,Nairo Quintana,Rodez,Mende
+2015,15,André Greipel,Lotto-Soudal,Chris Froome,Peter Sagan,Joaquim Rodriguez,Nairo Quintana,Mende,Valence
+2015,16,Ruben Plaza,Lampre - Merida,Chris Froome,Peter Sagan,Joaquim Rodriguez,Nairo Quintana,Bourg-de-Péage,Gap
+2015,17,Simon Geschke,Team Giant-Alpecin,Chris Froome,Peter Sagan,Joaquim Rodriguez,Nairo Quintana,Digne-les-Bains,Pra Loup
+2015,18,Romain Bardet,AG2R La Mondiale,Chris Froome,Peter Sagan,Joaquim Rodriguez,Nairo Quintana,Gap,Saint-Jean-de-Maurienne
+2015,19,Vincenzo Nibali,Astana Pro Team,Chris Froome,Peter Sagan,Romain Bardet,Nairo Quintana,Saint-Jean-de-Maurienne,La Toussuire
+2015,20,Thibaut Pinot,FDJ,Chris Froome,Peter Sagan,Romain Bardet,Nairo Quintana,Modane Valfréjus,Alpe d'Huez
+2015,21,André Greipel,Lotto-Soudal,Chris Froome,Peter Sagan,Chris Froome,Nairo Quintana,Sèvres - Grand Paris Seine Ouest,Paris Champs-Élysées
+2016,1,Mark Cavendish,Team Dimension Data,Mark Cavendish,Marcel Kittel,Paul Voss,Edward Theuns,Mont-Saint-Michel,Utah Beach Sainte-Marie-du-Mont
+2016,2,Peter Sagan,Tinkoff,Peter Sagan,Mark Cavendish,Jasper Stuyven,Julian Alaphilippe,Saint-Lô,Cherbourg-en-Cotentin
+2016,3,Mark Cavendish,Team Dimension Data,Peter Sagan,Mark Cavendish,Jasper Stuyven,Julian Alaphilippe,Granville,Angers
+2016,4,Marcel Kittel,Etixx-Quick Step,Peter Sagan,Mark Cavendish,Jasper Stuyven,Julian Alaphilippe,Saumur,Limoges
+2016,5,Greg Van Avermaet,BMC Racing Team,Greg Van Avermaet,Peter Sagan,Thomas De Gendt,Julian Alaphilippe,Limoges,Le Lioran
+2016,6,Mark Cavendish,Team Dimension Data,Greg Van Avermaet,Mark Cavendish,Thomas De Gendt,Julian Alaphilippe,Arpajon-sur-Cère,Montauban
+2016,7,Steve Cummings,Team Dimension Data,Greg Van Avermaet,Mark Cavendish,Thomas De Gendt,Adam Yates,L'Isle-Jourdain,Lac de Payolle
+2016,8,Chris Froome,Team Sky,Chris Froome,Mark Cavendish,Rafal Majka,Adam Yates,Pau,Bagnères-de-Luchon
+2016,9,Tom Dumoulin,Team Giant-Alpecin,Chris Froome,Mark Cavendish,Thibaut Pinot,Adam Yates,Vielha Val d'Aran,Andorra
+2016,10,Michael Matthews,Orica-BikeExchange,Chris Froome,Peter Sagan,Thibaut Pinot,Adam Yates,Escaldes-Engordany,Revel
+2016,11,Peter Sagan,Tinkoff,Chris Froome,Peter Sagan,Thibaut Pinot,Adam Yates,Carcassonne,Montpellier
+2016,12,Thomas De Gendt,Lotto Soudal,Chris Froome,Peter Sagan,Thomas De Gendt,Adam Yates,Montpellier,Mont Ventoux
+2016,13,Tom Dumoulin,Team Giant-Alpecin,Chris Froome,Peter Sagan,Thomas De Gendt,Adam Yates,Bourg-Saint-Andéol,La Caverne du Pont-d'Arc
+2016,14,Mark Cavendish,Team Dimension Data,Chris Froome,Peter Sagan,Thomas De Gendt,Adam Yates,Montélimar,Villars-les-Dombes Parc des Oiseaux
+2016,15,Jarlinson Pantano,IAM Cycling,Chris Froome,Peter Sagan,Rafal Majka,Adam Yates,Bourg-en-Bresse,Culoz
+2016,16,Peter Sagan,Tinkoff,Chris Froome,Peter Sagan,Rafal Majka,Adam Yates,Moirans-en-Montagne,Bern
+2016,17,Ilnur Zakarin,Team Katusha,Chris Froome,Peter Sagan,Rafal Majka,Adam Yates,Bern,Finhaut-Emosson
+2016,18,Chris Froome,Team Sky,Chris Froome,Peter Sagan,Rafal Majka,Adam Yates,Sallanches,Megève
+2016,19,Romain Bardet,AG2R La Mondiale,Chris Froome,Peter Sagan,Rafal Majka,Adam Yates,Albertville,Saint-Gervais Mont-Blanc
+2016,20,Ion Izagirre,Movistar Team,Chris Froome,Peter Sagan,Rafal Majka,Adam Yates,Megève,Morzine
+2016,21,André Greipel,Lotto Soudal,Chris Froome,Peter Sagan,Rafal Majka,Adam Yates,Chantilly,Paris Champs-Élysées
+2017,1,Geraint Thomas,Team Sky,Geraint Thomas,Vasili Kiryienka,,Stefan Küng,Düsseldorf,Düsseldorf
+2017,2,Marcel Kittel,Quick - Step Floors,Geraint Thomas,Marcel Kittel,Taylor Phinney,Stefan Küng,Düsseldorf,Liège
+2017,3,Peter Sagan,Bora - Hansgrohe,Geraint Thomas,Marcel Kittel,Nathan Brown,Pierre Latour,Verviers,Longwy
+2017,4,Arnaud Demare,FDJ,Geraint Thomas,Arnaud Demare,Nathan Brown,Pierre Latour,Mondorf-les-Bains,Vittel
+2017,5,Fabio Aru,Astana Pro Team,Chris Froome,Arnaud Demare,Fabio Aru,Simon Yates,Vittel,La Planche des Belles Filles
+2017,6,Marcel Kittel,Quick - Step Floors,Chris Froome,Arnaud Demare,Fabio Aru,Simon Yates,Vesoul,Troyes
+2017,7,Marcel Kittel,Quick - Step Floors,Chris Froome,Marcel Kittel,Fabio Aru,Simon Yates,Troyes,Nuits-Saint-Georges
+2017,8,Lilian Calmejane,Direct Energie,Chris Froome,Marcel Kittel,Lilian Calmejane,Simon Yates,Dole,Station des Rousses
+2017,9,Rigoberto Uran,Cannondale Drapac Professional Cycling Team,Chris Froome,Marcel Kittel,Warren Barguil,Simon Yates,Nantua,Chambéry
+2017,10,Marcel Kittel,Quick - Step Floors,Chris Froome,Marcel Kittel,Warren Barguil,Simon Yates,Périgueux,Bergerac
+2017,11,Marcel Kittel,Quick - Step Floors,Chris Froome,Marcel Kittel,Warren Barguil,Simon Yates,Eymet,Pau
+2017,12,Romain Bardet,AG2R La Mondiale,Fabio Aru,Marcel Kittel,Warren Barguil,Simon Yates,Pau,Peyragudes
+2017,13,Warren Barguil,Team Sunweb,Fabio Aru,Marcel Kittel,Warren Barguil,Simon Yates,Saint-Girons,Foix
+2017,14,Michael Matthews,Team Sunweb,Chris Froome,Marcel Kittel,Warren Barguil,Simon Yates,Blagnac,Rodez
+2017,15,Bauke Mollema,Trek - Segafredo,Chris Froome,Marcel Kittel,Warren Barguil,Simon Yates,Laissac-Sévérac l'Église,Le Puy-en-Velay
+2017,16,Michael Matthews,Team Sunweb,Chris Froome,Marcel Kittel,Warren Barguil,Simon Yates,Le Puy-en-Velay,Romans-sur-Isère
+2017,17,Primoz Roglic,Team Lotto Nl - Jumbo,Chris Froome,Michael Matthews,Warren Barguil,Simon Yates,La Mure,Serre-Chevalier
+2017,18,Warren Barguil,Team Sunweb,Chris Froome,Michael Matthews,Warren Barguil,Simon Yates,Briançon,Izoard
+2017,19,Edvald Boasson-Hagen,Team Dimension Data,Chris Froome,Michael Matthews,Warren Barguil,Simon Yates,Embrun,Salon-de-Provence
+2017,20,Maciej Bodnar,Bora - Hansgrohe,Chris Froome,Michael Matthews,Warren Barguil,Simon Yates,Marseille,Marseille
+2017,21,Dylan Groenewegen,Team Lotto Nl - Jumbo,Chris Froome,Michael Matthews,Warren Barguil,Simon Yates,Montgeron,Paris Champs-Élysées
+2018,1,Fernando Gaviria,Quick - Step Floors,Fernando Gaviria,Marcel Kittel,Kévin Ledanois,Dylan Groenewegen,Noirmoutier-en-l'Île,Fontenay-le-Comte
+2018,2,Peter Sagan,Bora - Hansgrohe,Peter Sagan,Alexander Kristoff,Dion Smith,Fernando Gaviria,Mouilleron-Saint-Germain,La Roche-sur-Yon
+2018,3,BMC Racing Team,,Greg Van Avermaet,Peter Sagan,Dion Smith,Soren Kragh Andersen,Cholet,Cholet
+2018,4,Fernando Gaviria,Quick - Step Floors,Greg Van Avermaet,Peter Sagan,Dion Smith,Soren Kragh Andersen,La Baule,Sarzeau
+2018,5,Peter Sagan,Bora - Hansgrohe,Greg Van Avermaet,Peter Sagan,Toms Skujins,Soren Kragh Andersen,Lorient,Quimper
+2018,6,Daniel Martin,UAE Team Emirates,Greg Van Avermaet,Peter Sagan,Toms Skujins,Soren Kragh Andersen,Brest,Mûr-de-Bretagne
+2018,7,Dylan Groenewegen,Team Lotto Nl - Jumbo,Greg Van Avermaet,Peter Sagan,Toms Skujins,Soren Kragh Andersen,Fougères,Chartres
+2018,8,Dylan Groenewegen,Team Lotto Nl - Jumbo,Greg Van Avermaet,Peter Sagan,Toms Skujins,Soren Kragh Andersen,Dreux,Amiens
+2018,9,John Degenkolb,Trek - Segafredo,Greg Van Avermaet,Peter Sagan,Toms Skujins,Soren Kragh Andersen,Arras,Roubaix
+2018,10,Julian Alaphilippe,Quick - Step Floors,Greg Van Avermaet,Peter Sagan,Julian Alaphilippe,Pierre Latour,Annecy,Le Grand-Bornand
+2018,11,Geraint Thomas,Team Sky,Geraint Thomas,Peter Sagan,Julian Alaphilippe,Pierre Latour,Albertville,La Rosière Espace San Bernardo
+2018,12,Geraint Thomas,Team Sky,Geraint Thomas,Peter Sagan,Julian Alaphilippe,Pierre Latour,Bourg-Saint-Maurice Les Arcs,Alpe d'Huez
+2018,13,Peter Sagan,Bora - Hansgrohe,Geraint Thomas,Peter Sagan,Julian Alaphilippe,Pierre Latour,Le Bourg d'Oisans,Valence
+2018,14,Omar Fraile,Astana Pro Team,Geraint Thomas,Peter Sagan,Julian Alaphilippe,Pierre Latour,Saint-Paul-Trois-Châteaux,Mende
+2018,15,Magnus Cort,Astana Pro Team,Geraint Thomas,Peter Sagan,Julian Alaphilippe,Pierre Latour,Millau,Carcassonne
+2018,16,Julian Alaphilippe,Quick - Step Floors,Geraint Thomas,Peter Sagan,Julian Alaphilippe,Pierre Latour,Carcassonne,Bagnères-de-Luchon
+2018,17,Nairo Quintana,Movistar Team,Geraint Thomas,Peter Sagan,Julian Alaphilippe,Pierre Latour,Bagnères-de-Luchon,Saint-Lary-Soulan Col du Portet
+2018,18,Arnaud Demare,Groupama - FDJ,Geraint Thomas,Peter Sagan,Julian Alaphilippe,Pierre Latour,Trie-sur-Baïse,Pau
+2018,19,Primoz Roglic,Team Lotto Nl - Jumbo,Geraint Thomas,Peter Sagan,Julian Alaphilippe,Pierre Latour,Lourdes,Laruns
+2018,20,Tom Dumoulin,Team Sunweb,Geraint Thomas,Peter Sagan,Julian Alaphilippe,Pierre Latour,Saint-Pée-sur-Nivelle,Espelette
+2018,21,Alexander Kristoff,UAE Team Emirates,Geraint Thomas,Peter Sagan,Julian Alaphilippe,Pierre Latour,Houilles,Paris Champs-Élysées
+2019,1,Mike Teunissen,Team Jumbo - Visma,Mike Teunissen,Peter Sagan,Greg Van Avermaet,Caleb Ewan,Brussels,Brussels
+2019,2,Team Jumbo - Visma,,Mike Teunissen,Peter Sagan,Greg Van Avermaet,Wout Van Aert,Brussels Royal Palace,Brussels Atomium
+2019,3,Julian Alaphilippe,Deceuninck - Quick - Step,Julian Alaphilippe,Peter Sagan,Tim Wellens,Wout Van Aert,Binche,Épernay
+2019,4,Elia Viviani,Deceuninck - Quick - Step,Julian Alaphilippe,Peter Sagan,Tim Wellens,Wout Van Aert,Reims,Nancy
+2019,5,Peter Sagan,Bora - Hansgrohe,Julian Alaphilippe,Peter Sagan,Tim Wellens,Wout Van Aert,Saint-Dié-des-Vosges,Colmar
+2019,6,Dylan Teuns,Bahrain - Merida,Giulio Ciccone,Peter Sagan,Tim Wellens,Egan Bernal,Mulhouse,La Planche des Belles Filles
+2019,7,Dylan Groenewegen,Team Jumbo - Visma,Giulio Ciccone,Peter Sagan,Tim Wellens,Egan Bernal,Belfort,Chalon-sur-Saône
+2019,8,Thomas De Gendt,Lotto Soudal,Julian Alaphilippe,Peter Sagan,Tim Wellens,Giulio Ciccone,Mâcon,Saint-Étienne
+2019,9,Daryl Impey,Mitchelton - Scott,Julian Alaphilippe,Peter Sagan,Tim Wellens,Giulio Ciccone,Saint-Étienne,Brioude
+2019,10,Wout Van Aert,Team Jumbo - Visma,Julian Alaphilippe,Peter Sagan,Tim Wellens,Egan Bernal,Saint-Flour,Albi
+2019,11,Caleb Ewan,Lotto Soudal,Julian Alaphilippe,Peter Sagan,Tim Wellens,Egan Bernal,Albi,Toulouse
+2019,12,Simon Yates,Mitchelton - Scott,Julian Alaphilippe,Peter Sagan,Tim Wellens,Egan Bernal,Toulouse,Bagnères-de-Bigorre
+2019,13,Julian Alaphilippe,Deceuninck - Quick - Step,Julian Alaphilippe,Peter Sagan,Tim Wellens,Enric Mas,Pau,Pau
+2019,14,Thibaut Pinot,Groupama - FDJ,Julian Alaphilippe,Peter Sagan,Tim Wellens,Egan Bernal,Tarbes,Tourmalet Barèges
+2019,15,Simon Yates,Mitchelton - Scott,Julian Alaphilippe,Peter Sagan,Tim Wellens,Egan Bernal,Limoux,Foix Prat d'Albis
+2019,16,Caleb Ewan,Lotto Soudal,Julian Alaphilippe,Peter Sagan,Tim Wellens,Egan Bernal,Nîmes,Nîmes
+2019,17,Matteo Trentin,Mitchelton - Scott,Julian Alaphilippe,Peter Sagan,Tim Wellens,Egan Bernal,Pont du Gard,Gap
+2019,18,Nairo Quintana,Movistar Team,Julian Alaphilippe,Peter Sagan,Romain Bardet,Egan Bernal,Embrun,Valloire
+2019,19,,,Egan Bernal,Peter Sagan,Romain Bardet,David Gaudu,Saint-Jean-de-Maurienne,Tignes
+2019,20,Vincenzo Nibali,Bahrain - Merida,Egan Bernal,Peter Sagan,Romain Bardet,David Gaudu,Albertville,Val Thorens
+2019,21,Caleb Ewan,Lotto Soudal,Egan Bernal,Peter Sagan,Romain Bardet,Egan Bernal,Rambouillet,Paris Champs-Élysées
+2020,1,Alexander Kristoff,UAE Team Emirates,Alexander Kristoff,Peter Sagan,Fabien Grellier,Mads Pedersen,Nice,Nice
+2020,2,Julian Alaphilippe,Deceuninck - Quick - Step,Julian Alaphilippe,Alexander Kristoff,Benoit Cosnefroy,Marc Hirschi,Nice,Nice
+2020,3,Caleb Ewan,Lotto Soudal,Julian Alaphilippe,Peter Sagan,Benoit Cosnefroy,Marc Hirschi,Nice,Sisteron
+2020,4,Primoz Roglic,Team Jumbo - Visma,Julian Alaphilippe,Peter Sagan,Benoit Cosnefroy,Tadej Pogacar,Sisteron,Orcières-Merlette
+2020,5,Wout Van Aert,Team Jumbo - Visma,Adam Yates,Sam Bennett,Benoit Cosnefroy,Tadej Pogacar,Gap,Privas
+2020,6,Alexey Lutsenko,Astana Pro Team,Adam Yates,Sam Bennett,Benoit Cosnefroy,Tadej Pogacar,Le Teil,Mont Aigoual
+2020,7,Wout Van Aert,Team Jumbo - Visma,Adam Yates,Peter Sagan,Benoit Cosnefroy,Egan Bernal,Millau,Lavaur
+2020,8,Nans Peters,AG2R La Mondiale,Adam Yates,Peter Sagan,Benoit Cosnefroy,Egan Bernal,Cazères-sur-Garonne,Loudenvielle
+2020,9,Tadej Pogacar,UAE Team Emirates,Primoz Roglic,Peter Sagan,Benoit Cosnefroy,Egan Bernal,Pau,Laruns
+2020,10,Sam Bennett,Deceuninck - Quick - Step,Primoz Roglic,Sam Bennett,Benoit Cosnefroy,Egan Bernal,Île d'Oléron Le Château-d'Oléron,Île de Ré Saint-Martin-de-Ré
+2020,11,Caleb Ewan,Lotto Soudal,Primoz Roglic,Sam Bennett,Benoit Cosnefroy,Egan Bernal,Châtelaillon-Plage,Poitiers
+2020,12,Marc Hirschi,Team Sunweb,Primoz Roglic,Sam Bennett,Benoit Cosnefroy,Egan Bernal,Chauvigny,Sarran Corrèze
+2020,13,Daniel Felipe Martinez,EF Pro Cycling,Primoz Roglic,Sam Bennett,Benoit Cosnefroy,Tadej Pogacar,Châtel-Guyon,Puy Mary Cantal
+2020,14,Soren Kragh Andersen,Team Sunweb,Primoz Roglic,Sam Bennett,Benoit Cosnefroy,Tadej Pogacar,Clermont-Ferrand,Lyon
+2020,15,Tadej Pogacar,UAE Team Emirates,Primoz Roglic,Sam Bennett,Benoit Cosnefroy,Tadej Pogacar,Lyon,Grand Colombier
+2020,16,Lennard Kämna,Bora - Hansgrohe,Primoz Roglic,Sam Bennett,Benoit Cosnefroy,Tadej Pogacar,La Tour-du-Pin,Villard-de-Lans
+2020,17,Miguel Angel Lopez,Astana Pro Team,Primoz Roglic,Sam Bennett,Tadej Pogacar,Enric Mas,Grenoble,Méribel Col de la Loze
+2020,18,Michal Kwiatkowski,Ineos Grenadiers,Primoz Roglic,Sam Bennett,Richard Carapaz,Tadej Pogacar,Méribel,La Roche-sur-Foron
+2020,19,Soren Kragh Andersen,Team Sunweb,Primoz Roglic,Sam Bennett,Richard Carapaz,Tadej Pogacar,Bourg-en-Bresse,Champagnole
+2020,20,Tadej Pogacar,UAE Team Emirates,Tadej Pogacar,Sam Bennett,Richard Carapaz,Enric Mas,Lure,La Planche des Belles Filles
+2020,21,Sam Bennett,Deceuninck - Quick - Step,Tadej Pogacar,Sam Bennett,Tadej Pogacar,Tadej Pogacar,Mantes-la-Jolie,Paris Champs-Élysées
+2021,1,Julian Alaphilippe,Deceuninck - Quick - Step,Julian Alaphilippe,Michael Matthews,Ide Schelling,Tadej Pogacar,Brest,Landerneau
+2021,2,Mathieu Van der Poel,Alpecin - Fenix,Mathieu Van der Poel,Julian Alaphilippe,Ide Schelling,Tadej Pogacar,Perros-Guirec,Mûr-de-Bretagne
+2021,3,Tim Merlier,Alpecin - Fenix,Mathieu Van der Poel,Julian Alaphilippe,Ide Schelling,Tadej Pogacar,Lorient,Pontivy
+2021,4,Mark Cavendish,Deceuninck - Quick - Step,Mathieu Van der Poel,Mark Cavendish,Ide Schelling,Tadej Pogacar,Redon,Fougères
+2021,5,Tadej Pogacar,UAE Team Emirates,Mathieu Van der Poel,Mark Cavendish,Ide Schelling,Tadej Pogacar,Changé,Laval
+2021,6,Mark Cavendish,Deceuninck - Quick - Step,Mathieu Van der Poel,Mark Cavendish,Ide Schelling,Tadej Pogacar,Tours,Châteauroux
+2021,7,Matej Mohoric,Bahrain Victorious,Mathieu Van der Poel,Mark Cavendish,Matej Mohoric,Tadej Pogacar,Vierzon,Le Creusot
+2021,8,Dylan Teuns,Bahrain Victorious,Tadej Pogacar,Mark Cavendish,Wout Poels,Jonas Vingegaard,Oyonnax,Le Grand-Bornand
+2021,9,Ben O'Connor,AG2R Citroen Team,Tadej Pogacar,Mark Cavendish,Nairo Quintana,Jonas Vingegaard,Cluses,Tignes
+2021,10,Mark Cavendish,Deceuninck - Quick - Step,Tadej Pogacar,Mark Cavendish,Nairo Quintana,Jonas Vingegaard,Albertville,Valence
+2021,11,Wout Van Aert,Jumbo - Visma,Tadej Pogacar,Mark Cavendish,Nairo Quintana,Jonas Vingegaard,Sorgues,Malaucène
+2021,12,Nils Politt,Bora - Hansgrohe,Tadej Pogacar,Mark Cavendish,Nairo Quintana,Jonas Vingegaard,Saint-Paul-Trois-Châteaux,Nîmes
+2021,13,Mark Cavendish,Deceuninck - Quick - Step,Tadej Pogacar,Mark Cavendish,Nairo Quintana,Jonas Vingegaard,Nîmes,Carcassonne
+2021,14,Bauke Mollema,Trek - Segafredo,Tadej Pogacar,Mark Cavendish,Michael Woods,Jonas Vingegaard,Carcassonne,Quillan
+2021,15,Sepp Kuss,Jumbo - Visma,Tadej Pogacar,Mark Cavendish,Wout Poels,Jonas Vingegaard,Céret,Andorra la Vella
+2021,16,Patrick Konrad,Bora - Hansgrohe,Tadej Pogacar,Mark Cavendish,Wout Poels,Jonas Vingegaard,Pas de la Case,Saint-Gaudens
+2021,17,Tadej Pogacar,UAE Team Emirates,Tadej Pogacar,Mark Cavendish,Wout Poels,Jonas Vingegaard,Muret,Saint-Lary-Soulan Col du Portet
+2021,18,Tadej Pogacar,UAE Team Emirates,Tadej Pogacar,Mark Cavendish,Wout Poels,Jonas Vingegaard,Pau,Luz Ardiden
+2021,19,Matej Mohoric,Bahrain Victorious,Tadej Pogacar,Mark Cavendish,Wout Poels,Jonas Vingegaard,Mourenx,Libourne
+2021,20,Wout Van Aert,Jumbo - Visma,Tadej Pogacar,Mark Cavendish,Wout Poels,Jonas Vingegaard,Libourne,Saint-Emilion
+2021,21,Wout Van Aert,Jumbo - Visma,Tadej Pogacar,Mark Cavendish,Tadej Pogacar,Tadej Pogacar,Chatou,Paris Champs-Élysées
+2022,1,Yves Lampaert,Quick-Step Alpha Vinyl Team,Yves Lampaert,Wout Van Aert,,Tadej Pogacar,Copenhagen,Copenhagen
+2022,2,Fabio Jakobsen,Quick-Step Alpha Vinyl Team,Wout Van Aert,Fabio Jakobsen,Magnus Cort,Tadej Pogacar,Roskilde,Nyborg
+2022,3,Dylan Groenewegen,Team BikeExchange-Jayco,Wout Van Aert,Fabio Jakobsen,Magnus Cort,Tadej Pogacar,Vejle,Sønderborg
+2022,4,Wout Van Aert,Jumbo - Visma,Wout Van Aert,Fabio Jakobsen,Magnus Cort,Tadej Pogacar,Dunkerque,Calais
+2022,5,Simon Clarke,Israel-Premier Tech,Wout Van Aert,Fabio Jakobsen,Magnus Cort,Tadej Pogacar,Lille,Arenberg Porte du Hainaut
+2022,6,Tadej Pogacar,UAE Team Emirates,Tadej Pogacar,Wout Van Aert,Magnus Cort,Tom Pidcock,Binche,Longwy
+2022,7,Tadej Pogacar,UAE Team Emirates,Tadej Pogacar,Wout Van Aert,Magnus Cort,Tom Pidcock,Tomblaine,La Super Planche des Belles Filles
+2022,8,Wout Van Aert,Jumbo - Visma,Tadej Pogacar,Wout Van Aert,Magnus Cort,Tom Pidcock,Dole,Lausanne
+2022,9,Bob Jungels,AG2R Citroen Team,Tadej Pogacar,Wout Van Aert,Simon Geschke,Tom Pidcock,Aigle,Châtel Les Portes du Soleil
+2022,10,Magnus Cort,EF Education - EasyPost,Tadej Pogacar,Wout Van Aert,Simon Geschke,Tom Pidcock,Morzine Les Portes du Soleil,Megève
+2022,11,Jonas Vingegaard,Jumbo - Visma,Jonas Vingegaard,Wout Van Aert,Simon Geschke,Tadej Pogacar,Albertville,Col du Granon Serre Chevalier
+2022,12,Tom Pidcock,Ineos Grenadiers,Jonas Vingegaard,Wout Van Aert,Simon Geschke,Tadej Pogacar,Briançon,Alpe d'Huez
+2022,13,Mads Pedersen,Trek - Segafredo,Jonas Vingegaard,Wout Van Aert,Simon Geschke,Tadej Pogacar,Le Bourg d'Oisans,Saint-Étienne
+2022,14,Michael Matthews,Team BikeExchange-Jayco,Jonas Vingegaard,Wout Van Aert,Simon Geschke,Tadej Pogacar,Saint-Étienne,Mende
+2022,15,Jasper Philipsen,Alpecin - Deceuninck,Jonas Vingegaard,Wout Van Aert,Simon Geschke,Tadej Pogacar,Rodez,Carcassonne
+2022,16,Hugo Houle,Israel-Premier Tech,Jonas Vingegaard,Wout Van Aert,Simon Geschke,Tadej Pogacar,Carcassonne,Foix
+2022,17,Tadej Pogacar,UAE Team Emirates,Jonas Vingegaard,Wout Van Aert,Simon Geschke,Tadej Pogacar,Saint-Gaudens,Peyragudes
+2022,18,Jonas Vingegaard,Jumbo - Visma,Jonas Vingegaard,Wout Van Aert,Simon Geschke,Tadej Pogacar,Lourdes,Hautacam
+2022,19,Christophe Laporte,Jumbo - Visma,Jonas Vingegaard,Wout Van Aert,Simon Geschke,Tadej Pogacar,Castelnau-Magnoac,Cahors
+2022,20,Wout Van Aert,Jumbo - Visma,Jonas Vingegaard,Wout Van Aert,Simon Geschke,Tadej Pogacar,Lacapelle-Marival,Rocamadour
+2022,21,Jasper Philipsen,Alpecin - Deceuninck,Jonas Vingegaard,Wout Van Aert,Jonas Vingegaard,Tadej Pogacar,Paris La Défense Arena,Paris Champs-Élysées
+2023,1,Adam Yates,UAE Team Emirates,Adam Yates,Simon Yates,Neilson Powless,Tadej Pogacar,Bilbao,Bilbao
+2023,2,Victor Lafay,Cofidis,Adam Yates,Victor Lafay,Neilson Powless,Tadej Pogacar,Vitoria-Gasteiz,San Sebastián
+2023,3,Jasper Philipsen,Alpecin-Deceuninck,Adam Yates,Victor Lafay,Neilson Powless,Tadej Pogacar,Amorebieta-Etxano,Bayonne
+2023,4,Jasper Philipsen,Alpecin-Deceuninck,Adam Yates,Jasper Philipsen,Neilson Powless,Tadej Pogacar,Dax,Nogaro
+2023,5,Jai Hindley,Bora - Hansgrohe,Jai Hindley,Jasper Philipsen,Felix Gall,Tadej Pogacar,Pau,Laruns
+2023,6,Tadej Pogacar,UAE Team Emirates,Jonas Vingegaard,Jasper Philipsen,Neilson Powless,Tadej Pogacar,Tarbes,Cauterets-Cambasque
+2023,7,Jasper Philipsen,Alpecin-Deceuninck,Jonas Vingegaard,Jasper Philipsen,Neilson Powless,Tadej Pogacar,Mont-de-Marsan,Bordeaux
+2023,8,Mads Pedersen,Lidl - Trek,Jonas Vingegaard,Jasper Philipsen,Neilson Powless,Tadej Pogacar,Libourne,Limoges
+2023,9,Michael Woods,Israel - Premier Tech,Jonas Vingegaard,Jasper Philipsen,Neilson Powless,Tadej Pogacar,Saint-Léonard-de-Noblat,Puy de Dôme
+2023,10,Pello Bilbao,Bahrain Victorious,Jonas Vingegaard,Jasper Philipsen,Neilson Powless,Tadej Pogacar,Vulcania,Issoire
+2023,11,Jasper Philipsen,Alpecin-Deceuninck,Jonas Vingegaard,Jasper Philipsen,Neilson Powless,Tadej Pogacar,Clermont-Ferrand,Moulins
+2023,12,Ion Izagirre,Cofidis,Jonas Vingegaard,Jasper Philipsen,Neilson Powless,Tadej Pogacar,Roanne,Belleville-en-Beaujolais
+2023,13,Michal Kwiatkowski,Ineos Grenadiers,Jonas Vingegaard,Jasper Philipsen,Neilson Powless,Tadej Pogacar,Châtillon-sur-Chalaronne,Grand Colombier
+2023,14,Carlos Rodriguez,Ineos Grenadiers,Jonas Vingegaard,Jasper Philipsen,Neilson Powless,Tadej Pogacar,Annemasse,Morzine Les Portes du Soleil
+2023,15,Wout Poels,Bahrain Victorious,Jonas Vingegaard,Jasper Philipsen,Giulio Ciccone,Tadej Pogacar,Les Gets les portes du soleil,Saint-Gervais Mont-Blanc
+2023,16,Jonas Vingegaard,Jumbo-Visma,Jonas Vingegaard,Jasper Philipsen,Giulio Ciccone,Tadej Pogacar,Passy,Combloux
+2023,17,Felix Gall,AG2R Citroen Team,Jonas Vingegaard,Jasper Philipsen,Giulio Ciccone,Tadej Pogacar,Saint-Gervais Mont-Blanc,Courchevel
+2023,18,Kasper Asgreen,Soudal Quick-Step,Jonas Vingegaard,Jasper Philipsen,Giulio Ciccone,Tadej Pogacar,Moûtiers,Bourg-en-Bresse
+2023,19,Matej Mohoric,Bahrain Victorious,Jonas Vingegaard,Jasper Philipsen,Giulio Ciccone,Tadej Pogacar,Moirans-en-Montagne,Poligny
+2023,20,Tadej Pogacar,UAE Team Emirates,Jonas Vingegaard,Jasper Philipsen,Giulio Ciccone,Tadej Pogacar,Belfort,Le Markstein Fellering
+2023,21,Jordi Meeus,Bora - Hansgrohe,Jonas Vingegaard,Jasper Philipsen,Giulio Ciccone,Tadej Pogacar,Saint-Quentin-en-Yvelines,Paris Champs-Élysées
+2024,1,Romain Bardet,Team DSM-Firmenich PostNL,Romain Bardet,Frank Van den Broek,Jonas Abrahamsen,Maxim Van Gils,Florence,Rimini
+2024,2,Kévin Vauquelin,Arkea-B&B Hotels,Tadej Pogacar,Jonas Abrahamsen,Valentin Madouas,Remco Evenepoel,Cesenatico,Bologna
+2024,3,Biniam Girmay,Intermarché - Wanty,Richard Carapaz,Jonas Abrahamsen,Valentin Madouas,Remco Evenepoel,Plaisance,Turin
+2024,4,Tadej Pogacar,UAE Team Emirates,Tadej Pogacar,Jonas Abrahamsen,Valentin Madouas,Remco Evenepoel,Pinerolo,Valloire
+2024,5,Mark Cavendish,Astana Qazaqstan Team,Tadej Pogacar,Biniam Girmay,Jonas Abrahamsen,Remco Evenepoel,Saint-Jean-de-Maurienne,Saint-Vulbas
+2024,6,Dylan Groenewegen,Team Jayco AlUla,Tadej Pogacar,Biniam Girmay,Jonas Abrahamsen,Remco Evenepoel,Mâcon,Dijon
+2024,7,Remco Evenepoel,Soudal Quick-Step,Tadej Pogacar,Biniam Girmay,Jonas Abrahamsen,Remco Evenepoel,Nuits-Saint-Georges,Gevrey-Chambertin
+2024,8,Biniam Girmay,Intermarché - Wanty,Tadej Pogacar,Biniam Girmay,Jonas Abrahamsen,Remco Evenepoel,Semur-en-Auxois,Colombey-les-deux-Églises
+2024,9,Anthony Turgis,TotalEnergies,Tadej Pogacar,Biniam Girmay,Jonas Abrahamsen,Remco Evenepoel,Troyes,Troyes
+2024,10,Jasper Philipsen,Alpecin-Deceuninck,Tadej Pogacar,Biniam Girmay,Jonas Abrahamsen,Remco Evenepoel,Orléans,Saint-Amand-Montrond
+2024,11,Jonas Vingegaard,Team Visma | Lease a Bike,Tadej Pogacar,Biniam Girmay,Jonas Abrahamsen,Remco Evenepoel,Évaux-les-Bains,Le Lioran
+2024,12,Biniam Girmay,Intermarché - Wanty,Tadej Pogacar,Biniam Girmay,Jonas Abrahamsen,Remco Evenepoel,Aurillac,Villeneuve-sur-Lot
+2024,13,Jasper Philipsen,Alpecin-Deceuninck,Tadej Pogacar,Biniam Girmay,Jonas Abrahamsen,Remco Evenepoel,Agen,Pau
+2024,14,Tadej Pogacar,UAE Team Emirates,Tadej Pogacar,Biniam Girmay,Jonas Vingegaard,Remco Evenepoel,Pau,Saint-Lary-Soulan Pla d'Adet
+2024,15,Tadej Pogacar,UAE Team Emirates,Tadej Pogacar,Biniam Girmay,Jonas Vingegaard,Remco Evenepoel,Loudenvielle,Plateau de Beille
+2024,16,Jasper Philipsen,Alpecin-Deceuninck,Tadej Pogacar,Biniam Girmay,Jonas Vingegaard,Remco Evenepoel,Gruissan,Nîmes
+2024,17,Richard Carapaz,EF Education - EasyPost,Tadej Pogacar,Biniam Girmay,Jonas Vingegaard,Remco Evenepoel,Saint-Paul-Trois-Châteaux,Superdévoluy
+2024,18,Victor Campenaerts,Lotto Dstny,Tadej Pogacar,Biniam Girmay,Jonas Vingegaard,Remco Evenepoel,Gap,Barcelonnette
+2024,19,Tadej Pogacar,UAE Team Emirates,Tadej Pogacar,Biniam Girmay,Richard Carapaz,Remco Evenepoel,Embrun,Isola 2000
+2024,20,Tadej Pogacar,UAE Team Emirates,Tadej Pogacar,Biniam Girmay,Richard Carapaz,Remco Evenepoel,Nice,Col de la Couillole
+2024,21,Tadej Pogacar,UAE Team Emirates,Tadej Pogacar,Biniam Girmay,Richard Carapaz,Remco Evenepoel,Monaco,Nice
+2025,1,Jasper Philipsen,Alpecin-Deceuninck,Jasper Philipsen,Anthony Turgis,Benjamin Thomas,Biniam Girmay,Lille,Lille
+2025,2,Mathieu Van der Poel,Alpecin-Deceuninck,Mathieu Van der Poel,Jasper Philipsen,Tadej Pogacar,Kévin Vauquelin,Lauwin-Planque,Boulogne-sur-Mer
+2025,3,Tim Merlier,Soudal Quick-Step,Mathieu Van der Poel,Jonathan Milan,Tim Wellens,Kévin Vauquelin,Valenciennes,Dunkerque
+2025,4,Tadej Pogacar,UAE Team Emirates XRG,Mathieu Van der Poel,Jonathan Milan,Tadej Pogacar,Kévin Vauquelin,Amiens,Rouen
+2025,5,Remco Evenepoel,Soudal Quick-Step,Tadej Pogacar,Jonathan Milan,Jonas Vingegaard,Remco Evenepoel,Caen,Caen
+2025,6,Ben Healy,EF Education - EasyPost,Mathieu Van der Poel,Jonathan Milan,Tim Wellens,Remco Evenepoel,Bayeux,Vire Normandie
+2025,7,Tadej Pogacar,UAE Team Emirates XRG,Tadej Pogacar,Jonathan Milan,Tim Wellens,Remco Evenepoel,Saint-Malo,Mûr-de-Bretagne
+2025,8,Jonathan Milan,Lidl-Trek,Tadej Pogacar,Jonathan Milan,Tim Wellens,Remco Evenepoel,Saint-Méen-le-Grand,Laval
+2025,9,Tim Merlier,Soudal Quick-Step,Tadej Pogacar,Jonathan Milan,Tim Wellens,Remco Evenepoel,Chinon,Châteauroux
+2025,10,Simon Yates,Team Visma | Lease a Bike,Ben Healy,Jonathan Milan,Lenny Martinez,Remco Evenepoel,Ennezat,Le Mont-Dore Puy de Sancy
+2025,11,Jonas Abrahamsen,Uno-X Mobility,Ben Healy,Jonathan Milan,Lenny Martinez,Remco Evenepoel,Toulouse,Toulouse
+2025,12,Tadej Pogacar,UAE Team Emirates XRG,Tadej Pogacar,Jonathan Milan,Lenny Martinez,Remco Evenepoel,Auch,Hautacam
+2025,13,Tadej Pogacar,UAE Team Emirates XRG,Tadej Pogacar,Jonathan Milan,Lenny Martinez,Remco Evenepoel,Loudenvielle,Peyragudes
+2025,14,Thymen Arensman,Ineos Grenadiers,Tadej Pogacar,Jonathan Milan,Lenny Martinez,Florian Lipowitz,Pau,Luchon-Superbagnères
+2025,15,Tim Wellens,UAE Team Emirates XRG,Tadej Pogacar,Jonathan Milan,Lenny Martinez,Florian Lipowitz,Muret,Carcassonne
+2025,16,Valentin Paret-Peintre,Soudal Quick-Step,Tadej Pogacar,Jonathan Milan,Lenny Martinez,Florian Lipowitz,Montpellier,Mont Ventoux
+2025,17,Jonathan Milan,Lidl-Trek,Tadej Pogacar,Jonathan Milan,Lenny Martinez,Florian Lipowitz,Bollène,Valence
+2025,18,Ben O'Connor,Team Jayco AlUla,Tadej Pogacar,Jonathan Milan,Jonas Vingegaard,Florian Lipowitz,Vif,Courchevel Col de la Loze
+2025,19,Thymen Arensman,Ineos Grenadiers,Tadej Pogacar,Jonathan Milan,Jonas Vingegaard,Florian Lipowitz,Albertville,La Plagne
+2025,20,Kaden Groves,Alpecin-Deceuninck,Tadej Pogacar,Jonathan Milan,Jonas Vingegaard,Florian Lipowitz,Nantua,Pontarlier
+2025,21,Wout Van Aert,Team Visma | Lease a Bike,Tadej Pogacar,Jonathan Milan,Tadej Pogacar,Florian Lipowitz,Mantes-la-Ville,Paris Champs-Élysées
+2026,1,Team Visma | Lease a Bike,,Jonas Vingegaard,Egan Bernal,Tadej Pogacar,Juan Ayuso,Barcelona,Barcelona
+2026,2,Isaac Del Toro,UAE Team Emirates XRG,Jonas Vingegaard,Isaac Del Toro,Alex Molenaar,Juan Ayuso,Tarragona,Barcelona
+2026,3,Tadej Pogacar,UAE Team Emirates XRG,Tadej Pogacar,Jonas Vingegaard,Alex Baudin,Isaac Del Toro,Granollers,Les Angles
+2026,4,Mads Pedersen,Lidl-Trek,Torstein Træen,Mads Pedersen,Alex Baudin,Mathias Vacek,Carcassonne,Foix
+2026,5,Olav Kooij,Decathlon CMA CGM Team,Torstein Træen,Mads Pedersen,Alex Baudin,Mathias Vacek,Lannemezan,Pau
+2026,6,Tadej Pogacar,UAE Team Emirates XRG,Tadej Pogacar,Mads Pedersen,Jonas Vingegaard,Isaac Del Toro,Pau,Gavarnie-Gèdre
+2026,7,Tim Merlier,Soudal Quick-Step,Tadej Pogacar,Mads Pedersen,Jonas Vingegaard,Isaac Del Toro,Hagetmau,Bordeaux
+2026,8,Tim Merlier,Soudal Quick-Step,Tadej Pogacar,Mads Pedersen,Jonas Vingegaard,Isaac Del Toro,Périgueux,Bergerac
+2026,9,Mathieu Van der Poel,Alpecin-Premier Tech,Tadej Pogacar,Mads Pedersen,Jonas Vingegaard,Isaac Del Toro,Malemort,Ussel
+2026,10,Tadej Pogacar,UAE Team Emirates XRG,Tadej Pogacar,Mads Pedersen,Jonas Vingegaard,Juan Ayuso,Aurillac,Le Lioran
+2026,11,Søren Wærenskjold,Uno-X Mobility,Tadej Pogacar,Mads Pedersen,Jonas Vingegaard,Juan Ayuso,Vichy,Nevers
+2026,12,Tim Merlier,Soudal Quick-Step,Tadej Pogacar,Mads Pedersen,Jonas Vingegaard,Juan Ayuso,Circuit Nevers Magny-Cours,Chalon-sur-Saône
+2026,13,Mauro Schmid,Team Jayco AlUla,Tadej Pogacar,Mads Pedersen,Jonas Vingegaard,Juan Ayuso,Dole,Belfort
+2026,14,Tadej Pogacar,UAE Team Emirates XRG,Tadej Pogacar,Mads Pedersen,Valentin Paret-Peintre,Paul Seixas,Mulhouse,Le Markstein Fellering
+2026,15,Remco Evenepoel,Red Bull - Bora - Hansgrohe,Tadej Pogacar,Mads Pedersen,Valentin Paret-Peintre,Isaac Del Toro,Champagnole,Plateau de Solaison
+2026,16,Remco Evenepoel,Red Bull - Bora - Hansgrohe,Tadej Pogacar,Mads Pedersen,Valentin Paret-Peintre,Isaac Del Toro,Évian-les-Bains,Thonon-les-Bains
+2026,17,Jasper Philipsen,Alpecin-Premier Tech,Tadej Pogacar,Mads Pedersen,Valentin Paret-Peintre,Isaac Del Toro,Chambéry,Voiron
+2026,18,Richard Carapaz,EF Education - EasyPost,Tadej Pogacar,Mads Pedersen,Valentin Paret-Peintre,Isaac Del Toro,Voiron,Orcières-Merlette
+2026,19,Tadej Pogacar,UAE Team Emirates XRG,Tadej Pogacar,Mads Pedersen,Richard Carapaz,Isaac Del Toro,Gap,Alpe d'Huez
+2026,20,Richard Carapaz,EF Education - EasyPost,Tadej Pogacar,Mads Pedersen,Richard Carapaz,Isaac Del Toro,Le Bourg d'Oisans,Alpe d'Huez
+2026,21,Mathieu Van der Poel,Alpecin-Premier Tech,Tadej Pogacar,Mads Pedersen,Richard Carapaz,Isaac Del Toro,Thoiry,Paris Champs-Élysées

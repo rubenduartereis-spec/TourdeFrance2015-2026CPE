@@ -1,0 +1,9 @@
+conjunto,metodo,n_celulas,wMSE,skill_vs_terreno,spearman,pearson
+células comuns (ciclista viu o terreno no treino),terreno (sem informação do ciclista),3271,0.5920883152593652,0.0,0.005624172484485731,0.011395629453441993
+células comuns (ciclista viu o terreno no treino),média bruta ciclista×terreno,3271,0.31996477863974543,0.45959957257460093,0.6783672499536963,0.6714140131855271
+células comuns (ciclista viu o terreno no treino),v2 (encolhimento por momentos),3271,0.2889952742101724,0.51190512164798,0.6862430380517477,0.6805038199186633
+células comuns (ciclista viu o terreno no treino),REML só capacidade geral a,3271,0.43409211050274243,0.26684567265512127,0.5476736762484059,0.5356161915353288
+células comuns (ciclista viu o terreno no treino),REML a + b (modelo v3),3271,0.2849218051016756,0.5187849552868391,0.6877333913403864,0.6815305730875996
+ciclista no treino mas terreno novo,terreno (sem informação do ciclista),21,0.9434695186886023,0.0,0.23132691160753252,0.14399857940476793
+ciclista no treino mas terreno novo,REML só capacidade geral a,21,0.585390311151745,0.37953447402792406,0.5805194805194805,0.49193456940909763
+ciclista no treino mas terreno novo,REML a + b (modelo v3),21,0.585390311151745,0.37953447402792406,0.5805194805194805,0.49193456940909763

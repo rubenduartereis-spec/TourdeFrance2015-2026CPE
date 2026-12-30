@@ -1,0 +1,10 @@
+pandas>=2.2
+numpy>=1.26
+# Optional: browser test (tests/smoke_dashboard.py). Also needs `playwright install chromium`; pillow is used for the pixel-based contrast checks
+playwright>=1.45
+pillow>=10
+# Optional: only to rebuild the shipped fonts (tools/subset_fonts.py)
+fonttools>=4.50
+# Optional: only for the local fetch (tools/ltd_fetch_since_2015.py)
+# aiohttp, beautifulsoup4, lxml, requests, rich
+# The parked stage-level layer (archive/stage_level_v3/) also needs scipy>=1.11

@@ -1,0 +1,253 @@
+year,stage,final,wikipedia,legacy,override,status
+2015,1,itt,itt,itt,,agreed
+2015,2,flat,flat,flat,,agreed
+2015,3,hilly,hilly,flat,hilly,checked
+2015,4,flat,hilly,hilly,flat,override
+2015,5,flat,flat,flat,,agreed
+2015,6,flat,flat,flat,,agreed
+2015,7,flat,flat,flat,,agreed
+2015,8,hilly,hilly,flat,hilly,checked
+2015,9,ttt,ttt,ttt,,agreed
+2015,10,mountain,hilly,mountain,mountain,override
+2015,11,mountain,mountain,mountain,,agreed
+2015,12,mountain,mountain,mountain,,agreed
+2015,13,hilly,hilly,hilly,,agreed
+2015,14,hilly,hilly,hilly,,agreed
+2015,15,flat,flat,hilly,flat,checked
+2015,16,hilly,hilly,hilly,,agreed
+2015,17,mountain,mountain,mountain,,agreed
+2015,18,mountain,mountain,mountain,,agreed
+2015,19,mountain,mountain,mountain,,agreed
+2015,20,mountain,mountain,mountain,,agreed
+2015,21,flat,flat,flat,,agreed
+2016,1,flat,flat,flat,,agreed
+2016,2,flat,flat,flat,,agreed
+2016,3,flat,flat,flat,,agreed
+2016,4,flat,flat,flat,,agreed
+2016,5,hilly,hilly,hilly,,agreed
+2016,6,flat,flat,flat,,agreed
+2016,7,hilly,hilly,hilly,,agreed
+2016,8,mountain,mountain,mountain,,agreed
+2016,9,mountain,mountain,mountain,,agreed
+2016,10,hilly,hilly,hilly,,agreed
+2016,11,flat,flat,flat,,agreed
+2016,12,mountain,mountain,mountain,,agreed
+2016,13,itt,itt,itt,,agreed
+2016,14,flat,flat,flat,,agreed
+2016,15,mountain,mountain,mountain,,agreed
+2016,16,flat,flat,flat,,agreed
+2016,17,mountain,mountain,mountain,,agreed
+2016,18,itt,itt,itt,,agreed
+2016,19,mountain,mountain,mountain,,agreed
+2016,20,mountain,mountain,mountain,,agreed
+2016,21,flat,flat,flat,,agreed
+2017,1,itt,itt,itt,,agreed
+2017,2,flat,flat,flat,,agreed
+2017,3,hilly,hilly,hilly,,agreed
+2017,4,flat,flat,flat,,agreed
+2017,5,hilly,hilly,hilly,,agreed
+2017,6,flat,flat,flat,,agreed
+2017,7,flat,flat,flat,,agreed
+2017,8,hilly,hilly,hilly,,agreed
+2017,9,mountain,mountain,mountain,,agreed
+2017,10,flat,flat,flat,,agreed
+2017,11,flat,flat,flat,,agreed
+2017,12,mountain,mountain,mountain,,agreed
+2017,13,mountain,mountain,mountain,,agreed
+2017,14,hilly,hilly,hilly,,agreed
+2017,15,hilly,hilly,hilly,,agreed
+2017,16,hilly,hilly,hilly,,agreed
+2017,17,mountain,mountain,mountain,,agreed
+2017,18,mountain,mountain,mountain,,agreed
+2017,19,flat,flat,flat,,agreed
+2017,20,itt,itt,itt,,agreed
+2017,21,flat,flat,flat,,agreed
+2018,1,flat,flat,flat,,agreed
+2018,2,flat,flat,flat,,agreed
+2018,3,ttt,ttt,ttt,,agreed
+2018,4,flat,flat,flat,,agreed
+2018,5,hilly,hilly,hilly,,agreed
+2018,6,hilly,hilly,hilly,,agreed
+2018,7,flat,flat,flat,,agreed
+2018,8,flat,flat,flat,,agreed
+2018,9,hilly,hilly,flat,hilly,checked
+2018,10,mountain,mountain,mountain,,agreed
+2018,11,mountain,mountain,mountain,,agreed
+2018,12,mountain,mountain,mountain,,agreed
+2018,13,flat,flat,flat,,agreed
+2018,14,hilly,hilly,hilly,,agreed
+2018,15,hilly,hilly,hilly,,agreed
+2018,16,mountain,mountain,mountain,,agreed
+2018,17,mountain,mountain,mountain,,agreed
+2018,18,flat,flat,flat,,agreed
+2018,19,mountain,mountain,mountain,,agreed
+2018,20,itt,itt,itt,,agreed
+2018,21,flat,flat,flat,,agreed
+2019,1,flat,flat,flat,,agreed
+2019,2,ttt,ttt,ttt,,agreed
+2019,3,hilly,hilly,hilly,,agreed
+2019,4,flat,flat,flat,,agreed
+2019,5,hilly,hilly,hilly,,agreed
+2019,6,mountain,mountain,mountain,,agreed
+2019,7,flat,flat,flat,,agreed
+2019,8,hilly,hilly,hilly,,agreed
+2019,9,hilly,hilly,hilly,,agreed
+2019,10,flat,flat,flat,,agreed
+2019,11,flat,flat,flat,,agreed
+2019,12,mountain,mountain,hilly,mountain,checked
+2019,13,itt,itt,itt,,agreed
+2019,14,mountain,mountain,mountain,,agreed
+2019,15,mountain,mountain,mountain,,agreed
+2019,16,flat,flat,flat,,agreed
+2019,17,hilly,hilly,hilly,,agreed
+2019,18,mountain,mountain,mountain,,agreed
+2019,19,mountain,mountain,mountain,,agreed
+2019,20,mountain,mountain,mountain,,agreed
+2019,21,flat,flat,flat,,agreed
+2020,1,flat,flat,,,wikipedia only
+2020,2,hilly,hilly,,,wikipedia only
+2020,3,flat,flat,,,wikipedia only
+2020,4,hilly,hilly,,,wikipedia only
+2020,5,flat,flat,,,wikipedia only
+2020,6,hilly,hilly,,,wikipedia only
+2020,7,flat,flat,,,wikipedia only
+2020,8,mountain,mountain,,,wikipedia only
+2020,9,mountain,mountain,,,wikipedia only
+2020,10,flat,flat,,,wikipedia only
+2020,11,flat,flat,,,wikipedia only
+2020,12,hilly,hilly,,,wikipedia only
+2020,13,hilly,hilly,,,wikipedia only
+2020,14,hilly,hilly,,,wikipedia only
+2020,15,mountain,mountain,,,wikipedia only
+2020,16,mountain,mountain,,,wikipedia only
+2020,17,mountain,mountain,,,wikipedia only
+2020,18,mountain,mountain,,,wikipedia only
+2020,19,flat,flat,,,wikipedia only
+2020,20,itt,itt,,,wikipedia only
+2020,21,flat,flat,,,wikipedia only
+2021,1,hilly,hilly,,,wikipedia only
+2021,2,hilly,hilly,,,wikipedia only
+2021,3,flat,flat,,,wikipedia only
+2021,4,flat,flat,,,wikipedia only
+2021,5,itt,itt,,,wikipedia only
+2021,6,flat,flat,,,wikipedia only
+2021,7,hilly,hilly,,,wikipedia only
+2021,8,mountain,mountain,,,wikipedia only
+2021,9,mountain,mountain,,,wikipedia only
+2021,10,flat,flat,,,wikipedia only
+2021,11,mountain,mountain,,,wikipedia only
+2021,12,flat,flat,,,wikipedia only
+2021,13,flat,flat,,,wikipedia only
+2021,14,hilly,hilly,,,wikipedia only
+2021,15,mountain,mountain,,,wikipedia only
+2021,16,hilly,hilly,,,wikipedia only
+2021,17,mountain,mountain,,,wikipedia only
+2021,18,mountain,mountain,,,wikipedia only
+2021,19,flat,flat,,,wikipedia only
+2021,20,itt,itt,,,wikipedia only
+2021,21,flat,flat,,,wikipedia only
+2022,1,itt,itt,,,wikipedia only
+2022,2,flat,flat,,,wikipedia only
+2022,3,flat,flat,,,wikipedia only
+2022,4,hilly,hilly,,,wikipedia only
+2022,5,hilly,hilly,,,wikipedia only
+2022,6,hilly,hilly,,,wikipedia only
+2022,7,hilly,hilly,,,wikipedia only
+2022,8,hilly,hilly,,,wikipedia only
+2022,9,mountain,mountain,,,wikipedia only
+2022,10,hilly,hilly,,,wikipedia only
+2022,11,mountain,mountain,,,wikipedia only
+2022,12,mountain,mountain,,,wikipedia only
+2022,13,flat,flat,,,wikipedia only
+2022,14,hilly,hilly,,,wikipedia only
+2022,15,flat,flat,,,wikipedia only
+2022,16,mountain,mountain,,,wikipedia only
+2022,17,mountain,mountain,,,wikipedia only
+2022,18,mountain,mountain,,,wikipedia only
+2022,19,flat,flat,,,wikipedia only
+2022,20,itt,itt,,,wikipedia only
+2022,21,flat,flat,,,wikipedia only
+2023,1,hilly,hilly,,,wikipedia only
+2023,2,hilly,hilly,,,wikipedia only
+2023,3,flat,flat,,,wikipedia only
+2023,4,flat,flat,,,wikipedia only
+2023,5,mountain,mountain,,,wikipedia only
+2023,6,mountain,mountain,,,wikipedia only
+2023,7,flat,flat,,,wikipedia only
+2023,8,hilly,hilly,,,wikipedia only
+2023,9,mountain,mountain,,,wikipedia only
+2023,10,hilly,hilly,,,wikipedia only
+2023,11,flat,flat,,,wikipedia only
+2023,12,hilly,hilly,,,wikipedia only
+2023,13,mountain,mountain,,,wikipedia only
+2023,14,mountain,mountain,,,wikipedia only
+2023,15,mountain,mountain,,,wikipedia only
+2023,16,itt,itt,,,wikipedia only
+2023,17,mountain,mountain,,,wikipedia only
+2023,18,flat,flat,,,wikipedia only
+2023,19,hilly,hilly,,,wikipedia only
+2023,20,mountain,mountain,,,wikipedia only
+2023,21,flat,flat,,,wikipedia only
+2024,1,hilly,hilly,,,wikipedia only
+2024,2,hilly,hilly,,,wikipedia only
+2024,3,flat,flat,,,wikipedia only
+2024,4,mountain,mountain,,,wikipedia only
+2024,5,flat,flat,,,wikipedia only
+2024,6,flat,flat,,,wikipedia only
+2024,7,itt,itt,,,wikipedia only
+2024,8,flat,flat,,,wikipedia only
+2024,9,hilly,hilly,,,wikipedia only
+2024,10,flat,flat,,,wikipedia only
+2024,11,mountain,mountain,,,wikipedia only
+2024,12,flat,flat,,,wikipedia only
+2024,13,flat,flat,,,wikipedia only
+2024,14,mountain,mountain,,,wikipedia only
+2024,15,mountain,mountain,,,wikipedia only
+2024,16,flat,flat,,,wikipedia only
+2024,17,mountain,mountain,,,wikipedia only
+2024,18,hilly,hilly,,,wikipedia only
+2024,19,mountain,mountain,,,wikipedia only
+2024,20,mountain,mountain,,,wikipedia only
+2024,21,itt,itt,,,wikipedia only
+2025,1,flat,,flat,,legacy only
+2025,2,hilly,,hilly,,legacy only
+2025,3,flat,,flat,,legacy only
+2025,4,hilly,,hilly,,legacy only
+2025,5,itt,,itt,,legacy only
+2025,6,hilly,,hilly,,legacy only
+2025,7,hilly,,hilly,,legacy only
+2025,8,flat,,flat,,legacy only
+2025,9,flat,,flat,,legacy only
+2025,10,mountain,,mountain,,legacy only
+2025,11,flat,,flat,,legacy only
+2025,12,mountain,,mountain,,legacy only
+2025,13,itt,,itt,,legacy only
+2025,14,mountain,,mountain,,legacy only
+2025,15,hilly,,hilly,,legacy only
+2025,16,mountain,,mountain,,legacy only
+2025,17,flat,,flat,,legacy only
+2025,18,mountain,,mountain,,legacy only
+2025,19,mountain,,mountain,,legacy only
+2025,20,hilly,,hilly,,legacy only
+2025,21,flat,,flat,,legacy only
+2026,1,ttt,ttt,,,wikipedia only
+2026,2,hilly,hilly,,,wikipedia only
+2026,3,mountain,mountain,,,wikipedia only
+2026,4,hilly,hilly,,,wikipedia only
+2026,5,flat,flat,,,wikipedia only
+2026,6,mountain,mountain,,,wikipedia only
+2026,7,flat,flat,,,wikipedia only
+2026,8,flat,flat,,,wikipedia only
+2026,9,hilly,hilly,,,wikipedia only
+2026,10,mountain,mountain,,,wikipedia only
+2026,11,flat,flat,,,wikipedia only
+2026,12,flat,flat,,,wikipedia only
+2026,13,hilly,hilly,,,wikipedia only
+2026,14,mountain,mountain,,,wikipedia only
+2026,15,mountain,mountain,,,wikipedia only
+2026,16,itt,itt,,,wikipedia only
+2026,17,flat,flat,,,wikipedia only
+2026,18,mountain,mountain,,,wikipedia only
+2026,19,mountain,mountain,,,wikipedia only
+2026,20,mountain,mountain,,,wikipedia only
+2026,21,flat,flat,,,wikipedia only

@@ -1,0 +1,16 @@
+__pycache__/
+.venv/
+release/
+
+# Public-repository safety. Raw third-party per-stage tables and anything fetched locally stay on your machine
+# (ASO/PCS terms, GDPR): the small attributed extracts in data/derived/ are what the build falls back to.
+data/raw/tdf_2015_2019_stage_results.csv
+data/raw/2025_individual_results.csv
+data/raw/2025_riders.csv
+data/raw/extra/
+data/raw/ltd/
+data/processed/stage_results.csv
+archive/stage_level_v3/data/
+private/
+# Working notes for the next work session: private, never published.
+STATE.md

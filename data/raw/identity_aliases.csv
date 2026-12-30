@@ -1,0 +1,6 @@
+alias_key,canonical_key,status,reason
+guillaume guyonnet martin,guillaume martin,confirmed,"same rider (Guillaume Martin / Martin-Guyonnet): token sets nested, editions disjoint (2017-19 vs 2025)"
+cort magnus nielsen,cort magnus,confirmed,"same rider (Magnus Cort / Cort Nielsen): token sets nested, editions disjoint (2018-19 vs 2025)"
+herrada jose,herrada jesus,rejected,"different people (the Herrada brothers): never merge"
+atapuma darwin hurtado john,atapuma darwin hurtado jhon,confirmed,"same rider: letour.fr spells the first name John in 2017 and Jhon in 2018 (editions disjoint, identical other tokens)"
+daniel lay mc,daniel mclay,confirmed,"same rider: letour.fr spells the surname Mc Lay in 2016 and McLay in 2024 (editions disjoint, same letters once spaces are ignored)"

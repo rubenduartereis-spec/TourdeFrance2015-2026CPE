@@ -1,0 +1,121 @@
+year,rank,rider,team,gap_s
+2015,1,Chris Froome,Team Sky,0
+2015,2,Nairo Quintana,Movistar Team,72
+2015,3,Alejandro Valverde,Movistar Team,325
+2015,4,Vincenzo Nibali,Astana Pro Team,516
+2015,5,Alberto Contador,Tinkoff-Saxo,588
+2015,6,Robert Gesink,Team Lotto Nl - Jumbo,647
+2015,7,Bauke Mollema,Trek Factory Racing,914
+2015,8,Mathias Frank,IAM Cycling,939
+2015,9,Romain Bardet,AG2R La Mondiale,960
+2015,10,Pierre Rolland,Team Europcar,1050
+2016,1,Chris Froome,Team Sky,0
+2016,2,Romain Bardet,AG2R La Mondiale,245
+2016,3,Nairo Quintana,Movistar Team,261
+2016,4,Adam Yates,Orica-BikeExchange,282
+2016,5,Richie Porte,BMC Racing Team,317
+2016,6,Alejandro Valverde,Movistar Team,376
+2016,7,Joaquim Rodriguez,Team Katusha,418
+2016,8,Louis Meintjes,Lampre - Merida,418
+2016,9,Daniel Martin,Etixx-Quick Step,424
+2016,10,Roman Kreuziger,Tinkoff,431
+2017,1,Chris Froome,Team Sky,0
+2017,2,Rigoberto Uran,Cannondale Drapac Professional Cycling Team,54
+2017,3,Romain Bardet,AG2R La Mondiale,140
+2017,4,Mikel Landa,Team Sky,141
+2017,5,Fabio Aru,Astana Pro Team,185
+2017,6,Daniel Martin,Quick - Step Floors,282
+2017,7,Simon Yates,Orica - Scott,374
+2017,8,Louis Meintjes,UAE Team Emirates,500
+2017,9,Alberto Contador,Trek - Segafredo,529
+2017,10,Warren Barguil,Team Sunweb,565
+2018,1,Geraint Thomas,Team Sky,0
+2018,2,Tom Dumoulin,Team Sunweb,111
+2018,3,Chris Froome,Team Sky,144
+2018,4,Primoz Roglic,Team Lotto Nl - Jumbo,202
+2018,5,Steven Kruijswijk,Team Lotto Nl - Jumbo,368
+2018,6,Romain Bardet,AG2R La Mondiale,417
+2018,7,Mikel Landa,Movistar Team,457
+2018,8,Daniel Martin,UAE Team Emirates,545
+2018,9,Ilnur Zakarin,Team Katusha Alpecin,757
+2018,10,Nairo Quintana,Movistar Team,858
+2019,1,Egan Bernal,Team Ineos,0
+2019,2,Geraint Thomas,Team Ineos,71
+2019,3,Steven Kruijswijk,Team Jumbo - Visma,91
+2019,4,Emanuel Buchmann,Bora - Hansgrohe,116
+2019,5,Julian Alaphilippe,Deceuninck - Quick - Step,245
+2019,6,Mikel Landa,Movistar Team,263
+2019,7,Rigoberto Uran,EF Education First,315
+2019,8,Nairo Quintana,Movistar Team,330
+2019,9,Alejandro Valverde,Movistar Team,372
+2019,10,Warren Barguil,Team Arkea - Samsic,452
+2020,1,Tadej Pogacar,UAE Team Emirates,0
+2020,2,Primoz Roglic,Team Jumbo - Visma,59
+2020,3,Richie Porte,Trek - Segafredo,210
+2020,4,Mikel Landa,Bahrain - McLaren,358
+2020,5,Enric Mas,Movistar Team,367
+2020,6,Miguel Angel Lopez,Astana Pro Team,407
+2020,7,Tom Dumoulin,Team Jumbo - Visma,468
+2020,8,Rigoberto Uran,EF Pro Cycling,482
+2020,9,Adam Yates,Mitchelton - Scott,565
+2020,10,Damiano Caruso,Bahrain - McLaren,843
+2021,1,Tadej Pogacar,UAE Team Emirates,0
+2021,2,Jonas Vingegaard,Jumbo - Visma,320
+2021,3,Richard Carapaz,Ineos Grenadiers,423
+2021,4,Ben O'Connor,AG2R Citroen Team,602
+2021,5,Wilco Kelderman,Bora - Hansgrohe,613
+2021,6,Enric Mas,Movistar Team,703
+2021,7,Alexey Lutsenko,Astana - Premier Tech,743
+2021,8,Guillaume Martin,Cofidis,933
+2021,9,Pello Bilbao,Bahrain Victorious,964
+2021,10,Rigoberto Uran,EF Education - Nippo,1114
+2022,1,Jonas Vingegaard,Jumbo - Visma,0
+2022,2,Tadej Pogacar,UAE Team Emirates,163
+2022,3,Geraint Thomas,Ineos Grenadiers,442
+2022,4,David Gaudu,Groupama - FDJ,819
+2022,5,Aleksandr Vlasov,Bora - Hansgrohe,946
+2022,6,Nairo Quintana,Team Arkea - Samsic,993
+2022,7,Romain Bardet,Team DSM,1091
+2022,8,Louis Meintjes,Intermarche - Wanty - Gobert Materiaux,1124
+2022,9,Alexey Lutsenko,Astana - Qazaqstan Team,1376
+2022,10,Adam Yates,Ineos Grenadiers,1492
+2023,1,Jonas Vingegaard,Jumbo-Visma,0
+2023,2,Tadej Pogacar,UAE Team Emirates,449
+2023,3,Adam Yates,UAE Team Emirates,656
+2023,4,Simon Yates,Team Jayco AlUla,743
+2023,5,Carlos Rodriguez,Ineos Grenadiers,797
+2023,6,Pello Bilbao,Bahrain Victorious,807
+2023,7,Jai Hindley,Bora - Hansgrohe,884
+2023,8,Felix Gall,AG2R Citroen Team,969
+2023,9,David Gaudu,Groupama - FDJ,1388
+2023,10,Guillaume Martin,Cofidis,1590
+2024,1,Tadej Pogacar,UAE Team Emirates,0
+2024,2,Jonas Vingegaard,Team Visma | Lease a Bike,377
+2024,3,Remco Evenepoel,Soudal Quick-Step,558
+2024,4,João Almeida,UAE Team Emirates,1143
+2024,5,Mikel Landa,Soudal Quick-Step,1206
+2024,6,Adam Yates,UAE Team Emirates,1447
+2024,7,Carlos Rodriguez,Ineos Grenadiers,1504
+2024,8,Matteo Jorgenson,Team Visma | Lease a Bike,1594
+2024,9,Derek Gee,Israel - Premier Tech,1641
+2024,10,Santiago Buitrago,Bahrain Victorious,1743
+2025,1,Tadej Pogacar,UAE Team Emirates XRG,0
+2025,2,Jonas Vingegaard,Team Visma | Lease a Bike,264
+2025,3,Florian Lipowitz,Red Bull - Bora - Hansgrohe,660
+2025,4,Oscar Onley,Team Picnic PostNL,732
+2025,5,Felix Gall,Decathlon AG2R La Mondiale Team,1032
+2025,6,Tobias Halland Johannessen,Uno-X Mobility,1214
+2025,7,Kévin Vauquelin,Arkea-B&B Hotels,1355
+2025,8,Primoz Roglic,Red Bull - Bora - Hansgrohe,1530
+2025,9,Ben Healy,EF Education - EasyPost,1682
+2025,10,Jordan Jegat,TotalEnergies,1962
+2026,1,Tadej Pogacar,UAE Team Emirates XRG,0
+2026,2,Remco Evenepoel,Red Bull - Bora - Hansgrohe,386
+2026,3,Isaac Del Toro,UAE Team Emirates XRG,582
+2026,4,Paul Seixas,Decathlon CMA CGM Team,716
+2026,5,Lenny Martinez,Bahrain Victorious,782
+2026,6,Mattias Skjelmose,Lidl-Trek,899
+2026,7,Juan Ayuso,Lidl-Trek,1068
+2026,8,Richard Carapaz,EF Education - EasyPost,1200
+2026,9,Tom Pidcock,Pinarello-Q36.5 Pro Cycling Team,1768
+2026,10,Jordan Jegat,TotalEnergies,2001

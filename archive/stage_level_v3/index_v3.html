@@ -1,0 +1,506 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cycling Performance Explorer</title>
+<!--FONTS-->
+<style>
+:root{--paper:#fbf9f3;--panel:#fff;--ink:#23272b;--mute:#666b70;--line:#dedad0;--chip:#ece7dc;--band:#e8e3d6;--sel:#f4c400;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#14171a;--panel:#1c2024;--ink:#e8e6e1;--mute:#9aa0a6;--line:#343a40;--chip:#2a2f34;--band:#2b3238;color-scheme:dark}}
+:root[data-theme="dark"]{--paper:#14171a;--panel:#1c2024;--ink:#e8e6e1;--mute:#9aa0a6;--line:#343a40;--chip:#2a2f34;--band:#2b3238;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:inherit}
+body{margin:0;background:var(--paper);color:var(--ink);font:14px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
+h1,h2,h3{font-family:"Barlow Condensed","Arial Narrow",system-ui,sans-serif;font-weight:700}
+header,main,details{max-width:1400px;margin:0 auto;padding-left:20px;padding-right:20px}
+header{padding-top:16px}
+h1{font-size:36px;line-height:1;margin:0}
+#sub{margin:5px 0 12px;color:var(--mute)}#sub b{color:var(--ink)}
+.ctl{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:flex-end}
+.grp{display:flex;flex-direction:column;gap:4px;font-size:12px;color:var(--mute)}
+.grp span{display:flex;gap:4px;flex-wrap:wrap}
+button{font:inherit;font-size:13px;color:var(--ink);background:var(--chip);border:1px solid transparent;border-radius:999px;padding:3px 11px;cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+button:disabled{opacity:.45;cursor:not-allowed;background:repeating-linear-gradient(45deg,var(--chip),var(--chip) 4px,transparent 4px,transparent 8px)}
+button:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--sel);outline-offset:2px}
+input[type=range]{width:150px}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:5px}
+#bar{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:12px 0 0;min-height:30px;font-size:13px;color:var(--mute)}
+#bar button{border-color:var(--ink);background:var(--panel)}
+main{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:14px;padding-top:8px;padding-bottom:18px}
+@media (max-width:900px){main{grid-template-columns:minmax(0,1fr)}}
+.p{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 14px 8px;min-width:0}
+h2{font-size:22px;margin:0}h3{font-size:19px;margin:0}
+.h{margin:0 0 4px;color:var(--mute);font-size:12.5px}
+svg{width:100%;height:auto;display:block}
+svg text{fill:var(--ink);font-size:11px}
+.ax text,.lab{fill:var(--mute)}.ax line{stroke:var(--line)}.ax path{display:none}
+.hl{paint-order:stroke;stroke:var(--panel);stroke-width:3px}
+.pt{stroke:var(--panel);stroke-width:1;fill-opacity:.82;cursor:pointer}
+.pt.dim{fill-opacity:.13}
+.pt.sel{stroke:var(--ink);stroke-width:2.4;fill-opacity:1;filter:drop-shadow(0 0 5px var(--sel))}
+.pt.hov{stroke:var(--ink);stroke-width:2}
+.row{cursor:pointer}.row .bg{fill:transparent}.row.sel .bg{fill:var(--sel);fill-opacity:.3}.row.hov .bg{fill:var(--band)}
+.th{cursor:pointer;font-weight:600}.th:hover{text-decoration:underline}
+.ln{fill:none;stroke-width:2.2}g.hov .ln{stroke-width:4.5}
+#cards{display:grid;gap:12px;margin-top:6px}
+.card{border-left:5px solid var(--c);padding:2px 0 2px 10px}
+.kv{display:flex;flex-wrap:wrap;gap:2px 14px;color:var(--mute);font-size:12.5px;margin:2px 0 4px}.kv b{color:var(--ink)}
+.tb{display:grid;grid-template-columns:78px 1fr 74px;gap:6px;align-items:center;font-size:12px;margin:3px 0}
+.tr{position:relative;height:8px;background:var(--band);border-radius:4px}
+.tr i{position:absolute;left:0;top:0;bottom:0;border-radius:4px}
+.tr b{position:absolute;top:3px;height:2px;background:var(--ink)}
+.empty{color:var(--mute);margin:8px 0}
+details{color:var(--mute);font-size:13px;padding-bottom:28px}details p{max-width:84ch;margin:6px 0}details b{color:var(--ink)}
+#tip{position:fixed;pointer-events:none;background:var(--ink);color:var(--paper);padding:6px 9px;border-radius:6px;font-size:12px;max-width:270px;opacity:0;z-index:9;line-height:1.35}
+</style>
+<style>
+:root{--paper:#eef1f5;--panel:#fff;--ink:#0b1220;--mute:#586478;--line:#d3dae4;--chip:#e3e8f0;--band:#dde3ec;--sel:#ffd400;--bar:#080d18}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#05080f;--panel:#0e1521;--ink:#eef2f8;--mute:#8e9bb0;--line:#202b3b;--chip:#182233;--band:#1b2638}}
+:root[data-theme="dark"]{--paper:#05080f;--panel:#0e1521;--ink:#eef2f8;--mute:#8e9bb0;--line:#202b3b;--chip:#182233;--band:#1b2638}
+body{background:var(--paper);font-family:Barlow,system-ui,-apple-system,"Segoe UI",sans-serif}
+header{background:var(--bar);box-shadow:0 0 0 100vmax var(--bar);clip-path:inset(0 -100vmax);border-bottom:3px solid var(--sel);padding-bottom:10px;color:#eef2f8}
+@media (min-width:900px){header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5}body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bar);z-index:6}}
+h1{text-transform:uppercase;letter-spacing:.03em;color:#fff}h1 i{color:var(--sel);font-style:normal}
+header .grp,#sub,#bar{color:#9aa8bd}#sub b{color:#fff}
+header button{background:#16233a;color:#dfe7f3}header button[aria-pressed=true]{background:var(--sel);color:#08101e}#bar button{background:#16233a;border-color:var(--sel)}
+header input,header select{font:inherit;font-size:13px;background:#16233a;color:#fff;border:1px solid #2a3a57;border-radius:6px;padding:3px 7px;max-width:170px}
+h2{text-transform:uppercase;letter-spacing:.04em;border-left:5px solid var(--sel);padding-left:8px}
+.card h3{text-transform:uppercase;letter-spacing:.03em;font-size:24px}
+#eys{display:flex;gap:4px;flex-wrap:wrap;margin:6px 0 8px}
+#jc{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin-bottom:10px}
+.jc{border-left:6px solid var(--c);background:var(--chip);border-radius:4px;padding:5px 9px}
+.jc.k{background-image:radial-gradient(rgba(224,52,60,.4) 22%,transparent 24%);background-size:10px 10px}
+.jc b{display:block;font:700 12px "Barlow Condensed",sans-serif;letter-spacing:.09em;text-transform:uppercase;color:var(--mute)}
+.jc span{font:700 18px/1.15 "Barlow Condensed",sans-serif;cursor:pointer}
+/* v3: coverage line, selection tools, edition view */
+.covl{display:flex;flex-wrap:wrap;align-items:flex-end;gap:4px 8px;margin:0 0 10px;color:#9aa8bd;font-size:12px}
+.covl .ct{display:inline-flex;flex-direction:column;align-items:center;gap:3px;min-width:34px}
+.covl .ct b{font:600 11px "Barlow Condensed",sans-serif;letter-spacing:.05em;color:#9aa8bd}
+.covl .ct i{display:block;width:100%;height:5px;border-radius:2px;border:1px solid #7d8da8;box-sizing:border-box}
+.covl .ct i.on{background:var(--sel);border-color:var(--sel)}
+.covl .cl{margin-right:4px}
+#bar .undo,#bar .clr{background:transparent;border:1px solid #5b6b86;color:#dfe7f3}
+#bar .undo:disabled{opacity:.4;background:transparent}
+.x{float:right;width:26px;height:26px;padding:0;border-radius:50%;font-size:17px;line-height:24px;text-align:center;background:var(--chip);border:1px solid var(--line)}
+.x[hidden]{display:none}
+#edp{padding-bottom:14px}
+#eys{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 12px}
+.yb{position:relative;display:flex;flex-direction:column;align-items:flex-start;min-width:86px;padding:5px 10px 9px;border-radius:6px;background:var(--chip);border:1px solid transparent;text-align:left;font-family:"Barlow Condensed",sans-serif}
+.yb b{font-size:21px;line-height:1;letter-spacing:.02em}
+.yb span{font-size:12.5px;line-height:1.2;color:var(--mute);text-transform:uppercase;letter-spacing:.05em;max-width:92px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.yb i{position:absolute;left:0;right:0;bottom:0;height:4px;border-radius:0 0 5px 5px;border-top:1px dashed var(--mute)}
+.yb i.on{background:var(--sel);border-top:0}
+.yb[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.yb[aria-pressed=true] span{color:var(--paper);opacity:.85}
+.edg{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr) minmax(0,1.5fr);gap:14px;align-items:stretch}
+.edg2{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:16px;margin-top:6px}
+@media (max-width:1100px){.edg{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.edg #jc{grid-column:1/-1}}
+@media (max-width:760px){.edg,.edg2{grid-template-columns:minmax(0,1fr)}}
+#ehero{display:flex;flex-direction:column;justify-content:center;gap:3px;padding:14px 18px;border-radius:8px;border-left:8px solid var(--sel);background:var(--bar);color:#eef2f8;min-height:150px}
+#ehero .k{font:600 13px "Barlow Condensed",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#9aa8bd}
+#ehero .n{font:800 clamp(30px,4vw,46px)/1 "Barlow Condensed",sans-serif;text-transform:uppercase;color:#fff}
+#ehero .s{font:700 18px "Barlow Condensed",sans-serif;letter-spacing:.03em;color:var(--sel)}
+#ehero .s2{font-size:13px;color:#9aa8bd}
+#epod{display:flex;align-items:flex-end;gap:6px}
+.pd{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px;padding:8px 9px;border-radius:6px 6px 0 0;background:var(--chip)}
+.pd.p1{min-height:150px;box-shadow:inset 0 5px 0 var(--sel)}
+.pd.p2{min-height:122px;box-shadow:inset 0 3px 0 #aab4c3}
+.pd.p3{min-height:100px;box-shadow:inset 0 3px 0 #b9804f}
+.pd .r{font:800 30px/1 "Barlow Condensed",sans-serif;color:var(--mute);margin-top:4px}
+.pd.p1 .r{color:var(--ink)}
+.pd .n{font:700 17px/1.1 "Barlow Condensed",sans-serif;text-transform:uppercase;overflow-wrap:anywhere}
+.pd .t{font-size:11.5px;line-height:1.2;color:var(--mute)}
+.pd .g{margin-top:auto;font:700 15px "Barlow Condensed",sans-serif}
+.lk.on{cursor:pointer;text-decoration:underline dotted;text-underline-offset:3px}
+.lk.on:hover{text-decoration-style:solid}
+.sh{font:700 14px "Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.08em;color:var(--mute);margin:14px 0 4px}
+#rb,#yb{display:grid;grid-template-columns:var(--cols);gap:3px}
+#yb{margin-top:4px}
+.st{position:relative;display:flex;flex-direction:column;justify-content:space-between;min-height:58px;padding:4px 5px;border-radius:4px;overflow:hidden;outline-offset:1px}
+.st .sn{font:800 19px/1 "Barlow Condensed",sans-serif}
+.st .sw{font:600 11.5px/1.1 "Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.03em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.st small{position:absolute;right:5px;top:4px;font:700 12px "Barlow Condensed",sans-serif;opacity:.92}
+.st.t0{background:#3f9b62;color:#0b1220}.st.t1{background:#dd8f2d;color:#0b1220}.st.t2{background:#c2392f;color:#fff}.st.t3{background:#2e6fb7;color:#fff}.st.t4{background:#7b5ea7;color:#fff}.st.tx{background:var(--band);color:var(--ink)}
+.st.dis{outline:2px dashed var(--ink)}
+.st:focus-visible{outline:2px solid var(--sel);outline-offset:2px}
+.rs{display:flex;align-items:center;justify-content:center;writing-mode:vertical-rl;font:700 10px "Barlow Condensed",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--mute);border-left:1px dotted var(--line);border-right:1px dotted var(--line)}
+.yc{height:24px;border-radius:3px;font:700 11px/24px "Barlow Condensed",sans-serif;text-align:center;overflow:hidden;white-space:nowrap}
+.ylg{display:flex;flex-wrap:wrap;gap:4px 14px;margin:6px 0 4px;font-size:12px;color:var(--mute)}
+.ylg i{display:inline-block;width:11px;height:11px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+.ylg b{color:var(--ink);font-weight:600}
+@media (max-width:760px){#rb,#yb{grid-template-columns:repeat(auto-fill,minmax(54px,1fr))}.rs{display:none}}
+.cvt{border-collapse:collapse;font-size:12.5px;margin:6px 0 10px}
+.cvt th,.cvt td{padding:3px 12px;border-bottom:1px solid var(--line);text-align:center}
+.cvt th:first-child,.cvt td:first-child{text-align:left;font-weight:600}
+.pill{display:inline-block;min-width:34px;padding:0 8px;border-radius:999px;font-size:11.5px;line-height:18px}
+.pill.y{background:var(--sel);color:#0b1220}.pill.n{background:var(--chip);color:var(--mute)}
+.jc.k{background-image:none;position:relative;overflow:hidden}
+.jc.k::after{content:"";position:absolute;right:0;top:0;bottom:0;width:30%;background:radial-gradient(rgba(224,52,60,.45) 24%,transparent 26%) 0 0/9px 9px;pointer-events:none}
+.jh{display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px}.jh .sh{margin-right:auto}
+#jtab{display:flex;gap:4px;margin-top:10px}#jtab button{padding:1px 10px;font-size:12px}
+#tlg{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;margin:6px 0 0;font-size:12px;color:var(--mute)}
+#tlg i{display:inline-block;width:11px;height:11px;border-radius:2px;margin-right:5px;vertical-align:-1px}#tlg i.dsh{background:none;border:2px dashed var(--ink);box-sizing:border-box;margin-right:0}
+.ftog{display:none;margin:0 0 8px;background:#16233a;color:#dfe7f3;border:1px solid #2a3a57}
+@media (max-width:760px){.ftog{display:inline-block}.ctl:not(.open){display:none}}
+</style>
+</head>
+<body>
+<header>
+<h1>Cycling <i>Performance</i> Explorer</h1>
+<p id="sub"></p>
+<div class="covl" id="covl" role="group" aria-label="Data coverage by edition"></div>
+<button class="ftog" type="button" aria-expanded="false" aria-controls="fctl">Filters</button>
+<div class="ctl" id="fctl">
+<div class="grp">Editions (stage-level)<span id="yc"></span></div>
+<div class="grp">Stage types<span id="tc"></span></div>
+<div class="grp">Landscape<span id="ax"></span></div>
+<div class="grp">Heatmap<span id="hmc"></span></div>
+<label class="grp">Rider<input id="q" type="search" placeholder="Search name…"></label>
+<label class="grp">Nationality (2025 start list)<select id="nt"></select></label>
+<label class="grp">Team project<select id="tm"></select></label>
+<label class="grp">Age at the Tour<select id="ag"></select></label>
+<div class="grp">Status<span id="st"></span></div>
+<label class="grp">Minimum stages: <b id="mv"></b><input id="mn" type="range" min="5" max="60" value="15"></label>
+</div>
+<div id="bar"></div>
+</header>
+<main>
+<section class="p" id="edp" style="grid-column:1/-1"><h2>Edition</h2>
+<div id="eys" role="group" aria-label="Choose an edition"></div>
+<div class="edg"><div id="ehero"></div><div id="epod" role="group" aria-label="Podium"></div><div id="jc"></div></div>
+<div class="edg2"><div><h3 class="sh">General classification · gap to the winner</h3><svg id="gcv" viewBox="0 0 520 262" role="img" aria-label="Top ten of the final general classification with time gaps"></svg></div>
+<div><h3 class="sh">How close were the Tours? · winning margin</h3><svg id="mgv" viewBox="0 0 520 262" role="img" aria-label="Winning margin of each edition over second place"></svg></div></div>
+<h3 class="sh">Stage by stage · terrain, winner, rest days</h3><div id="rb"></div><div id="tlg"></div>
+<div class="jh"><h3 class="sh" id="jtitle"></h3><div id="jtab" role="group" aria-label="Choose a jersey"></div></div><div id="yb"></div><div class="ylg" id="ylg"></div>
+<p class="h" id="enote"></p></section>
+<section class="p"><h2>Strong and steady, or boom and bust? <button class="x" type="button" title="Clear selection" aria-label="Clear selection" hidden>×</button></h2><p class="h">Each dot is a rider. Colour: the terrain where they stand out most. Size: stages ridden.</p><p class="h" id="lg"></p><svg id="sc" viewBox="0 0 640 440"></svg></section>
+<section class="p"><h2>Where each rider is at home <button class="x" type="button" title="Clear selection" aria-label="Clear selection" hidden>×</button></h2><p class="h" id="hh"></p><svg id="hmv" viewBox="0 0 520 440"></svg></section>
+<section class="p"><h2>How form moves between Tours <button class="x" type="button" title="Clear selection" aria-label="Clear selection" hidden>×</button></h2><p class="h">Mean finishing percentile per edition for the riders you select. Grey band: the middle half of the peloton. Hatched years are filtered out or not loaded.</p><svg id="cr" viewBox="0 0 640 300"></svg></section>
+<section class="p"><h2>Riders in focus <button class="x" type="button" title="Clear selection" aria-label="Clear selection" hidden>×</button></h2><div id="cards"></div></section>
+<section class="p"><h2>Three weeks: who fades, who builds <button class="x" type="button" title="Clear selection" aria-label="Clear selection" hidden>×</button></h2><p class="h" id="wkn"></p><svg id="wkv" viewBox="0 0 520 330"></svg></section>
+</main>
+<details>
+<summary>How to read this</summary>
+<p><b>Finishing percentile P</b> = 1 − (rank − 1)/(N − 1): the share of classified riders a rider beat on a stage (1 = won, 0 = last). Ties take the mid-rank. Riders who abandon, do not start, miss the time limit or are disqualified have no P on that stage; they are never counted as last. Team time trials are excluded because the ranking belongs to the team.</p>
+<p><b>Level</b> is the mean P, shrunk towards the peloton mean with a random-effects estimator, so a rider with six stages is not ranked above one with sixty on luck alone. The ± is a 95% interval. <b>Consistency</b> = 1 − s²/(m(1 − m)), where m and s² are the mean and variance of P: 1 means the same relative result every stage, 0 means all or nothing. <b>Specialisation</b> is a terrain’s shrunk level minus the rider’s own average over the terrains shown.</p>
+<p><b>Read with care.</b> Ranks, not times: in a bunch sprint, contenders for the general classification share the sprinters’ time but not their rank, so flat-stage percentiles describe sprinters only. A domestique’s mountain percentile can reflect the gruppetto’s sprint, not effort. Roles, tactics and power data are not observed; this describes results, not physiology.</p>
+<p><b>Filters</b> act on rider-editions: <i>age</i> is completed years at the Grand Départ, <i>team project</i> follows one licence through sponsor renames, <i>Rode</i> and <i>Not in</i> refer to the latest edition with stage-level results, which is not the same as retired. Nationality is only known for the 2025 start list.</p>
+<p><b>Three weeks.</b> Weeks are the blocks between rest days, taken from the real stage dates (usually stages 1–9, 10–15 and 16–21; the rest days fall one stage earlier or later in some years). Each result is measured against the rider’s own shrunk level on that terrain, so a mountain-heavy week 3 does not penalise a sprinter. Change = mean(week 3) − mean(week 1), needs ≥ 4 stages in each, shrunk towards the peloton mean by a random-effects estimator; the reliability shown is τ²/(τ² + mean SE²). Riders who abandon have no week 3, so this is a survivors-only view.</p>
+<p><b>Finish type</b> uses raw times: k riders share the winner’s time, m is the gap to the next group. Bunch: k ≥ N/2. Reduced sprint: 6 ≤ k &lt; N/2. Solo: k = 1 and m ≥ 5 s. Break or small group: the rest. When and where a move started (early or late break, km solo) is not in the results; it needs a manual annotation layer.</p>
+<p><b>Coverage.</b> <span id="covp"></span></p>
+<p><b>Terrain labels</b> come from the Wikipedia stage tables (medium mountain counts as hilly, high mountain as mountain). Six stages are disputed between sources and carry a dashed outline in the Edition panel; using the other source’s labels would change the dominant profile of about 6% of riders.</p>
+</details>
+<details id="srcd"><summary>Data, sources and coverage</summary>
+<div id="cvt"></div>
+<p><b>Sources.</b> Stage-level percentiles: the <i>tdf</i> R package (TidyTuesday) for 2015–2019 and the supplied 2025 repository. Classifications, jerseys, stage winners and jersey holders: letour.fr results as mirrored by LeTourDataSet. Stage dates and terrain classes: Wikipedia stage tables (CC BY-SA 4.0). Fonts: Barlow Condensed (SIL OFL); charts: D3 (ISC). Code is MIT-licensed; derived data CC BY-SA 4.0.</p>
+<p><b>Not included.</b> Per-stage distances, abandonment reasons, bike brands and when a winning move started: none of them is in an open results table, and a guess would be worse than a gap.</p>
+<p><b>Privacy and safety.</b> Ages are completed years, never birth dates. The page makes no external requests.</p>
+</details>
+<div id="tip"></div>
+<script src="lib/d3.v7.min.js"></script>
+<script src="data.js"></script>
+<script>
+const D=TDF,TN=['Flat','Hilly','Mountain','Time trial'],TC=['#3f9b62','#dd8f2d','#c2392f','#2e6fb7'],AC='#8d9196';
+const TH=['Flat specialist (sprinter or lead-out)','Hilly specialist (puncheur or breakaway rider)','Mountain specialist (climber)','Time-trial specialist (rouleur)'];
+const Y0=Math.min(...D.awYears),Y1=Math.max(...D.awYears);
+const S={yrs:new Set(D.years),ty:new Set([0,1,2,3]),minN:15,sel:new Set(),hov:null,ax:'lc',hm:'spec',sort:'all'};
+const $=s=>document.querySelector(s),css=n=>getComputedStyle(document.documentElement).getPropertyValue('--'+n).trim();
+const f2=d3.format('.2f'),sg=d3.format('+.2f'),f0=d3.format('.0%'),esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let R=[],RM=new Map(),V=[],NR=0;
+
+// One-way random-effects shrinkage (method of moments). g = [{n,m,ss}] (count, mean, sum of squares about the mean).
+function shrink(g){
+  if(!g.length)return[];
+  const df=d3.sum(g,a=>Math.max(0,a.n-1)),sw=df>0?d3.sum(g,a=>a.ss)/df:.08,mu=d3.mean(g,a=>a.m);
+  const t2=Math.max(0,(g.length>1?d3.variance(g,a=>a.m):0)-d3.mean(g,a=>sw/a.n));
+  return g.map(a=>{const v=sw/a.n,B=t2>0?v/(v+t2):1;return{l:B*mu+(1-B)*a.m,sd:Math.sqrt(B*t2)}});
+}
+function calc(){
+  const A=new Map();NR=0;
+  for(const[r,y,t,p,k,s_,ag_,tm_]of D.rows){
+    if(!okR(y,t,ag_,tm_))continue;NR++;
+    let a=A.get(r);if(!a)A.set(r,a={r,name:D.riders[r],ps:[],w:0,t10:0,ty:[0,1,2,3].map(()=>({n:0,m:0,ss:0}))});
+    a.ps.push(p);a.w+=k===1;a.t10+=k<=10;
+    const q=a.ty[t];q.n++;const d=p-q.m;q.m+=d/q.n;q.ss+=d*(p-q.m);
+  }
+  const L=[...A.values()],act=[...S.ty];
+  for(const a of L){a.n=a.ps.length;a.m=d3.mean(a.ps);a.ss=d3.sum(a.ps,p=>(p-a.m)**2)}
+  shrink(L).forEach((s,i)=>{L[i].lv=s.l;L[i].sd=s.sd});
+  for(const t of act){const g=L.filter(a=>a.ty[t].n>0);shrink(g.map(a=>a.ty[t])).forEach((s,i)=>{g[i].ty[t].l=s.l;g[i].ty[t].sd=s.sd})}
+  for(const a of L){
+    const b=a.m*(1-a.m);a.cons=a.n>2&&b>.004?Math.max(0,1-a.ss/(a.n-1)/b):null;
+    a.pk=d3.quantile(a.ps.sort(d3.ascending),.9);
+    const h=act.filter(t=>a.ty[t].n>0),avg=d3.mean(h,t=>a.ty[t].l);
+    a.d=[0,1,2,3].map(t=>h.includes(t)?a.ty[t].l-avg:null);
+    const mx=h.length>1?d3.greatest(h,t=>a.d[t]):null;a.dom=mx!=null&&a.d[mx]>=.08?mx:-1;
+  }
+  calc2(L);return L;
+}
+const sv=id=>{const s=d3.select(id);s.selectAll('*').remove();return s};
+const tog=r=>{S.sel.has(r)?S.sel.delete(r):S.sel.add(r);render()};
+const col=r=>{const i=[...S.sel].indexOf(r);return i<0?css('ink'):d3.schemeTableau10[i%10]};
+const tip=(e,h)=>{const t=$('#tip');t.innerHTML=h;t.style.opacity=1;t.style.left=Math.min(e.clientX+14,innerWidth-t.offsetWidth-8)+'px';t.style.top=(e.clientY+14)+'px'};
+const untip=()=>{$('#tip').style.opacity=0};
+function hov(r){S.hov=r;document.querySelectorAll('.hov').forEach(e=>e.classList.remove('hov'));if(r!=null)document.querySelectorAll(`[data-r="${r}"]`).forEach(e=>e.classList.add('hov'));if(!S.sel.size)cards()}
+const rt=a=>`<b>${esc(a.name)}</b><br>${a.n} stages · level ${f2(a.lv)} ± ${f2(1.96*a.sd)}<br>consistency ${a.cons==null?'–':f2(a.cons)} · peak ${f2(a.pk)}<br>${a.dom<0?'All-rounder':TH[a.dom]}`;
+
+function sc(){
+  const W=640,H=440,M={l:50,r:16,t:18,b:46},s=sv('#sc'),T=S.ax==='tp';
+  const px=a=>T?(a.d[2]!=null&&a.d[0]!=null?a.d[2]-a.d[0]:null):a.cons,py=a=>T?a.d[3]:a.lv;
+  const P=V.filter(a=>px(a)!=null&&py(a)!=null);
+  if(!P.length){s.append('text').attr('x',W/2).attr('y',H/2).attr('text-anchor','middle').text('No riders pass the filters. Lower the minimum stages.');return}
+  const ex=f=>{const m=d3.max(P,a=>Math.abs(f(a)))*1.1||.1;return[-m,m]};
+  const x=d3.scaleLinear(T?ex(px):[Math.max(0,d3.min(P,px)-.03),1],[M.l,W-M.r]),y=d3.scaleLinear(T?ex(py):[d3.min(P,py)-.03,d3.max(P,py)+.03],[H-M.b,M.t]);
+  s.append('g').attr('class','ax').attr('transform',`translate(0,${H-M.b})`).call(d3.axisBottom(x).ticks(6).tickSize(M.t+M.b-H));
+  s.append('g').attr('class','ax').attr('transform',`translate(${M.l},0)`).call(d3.axisLeft(y).ticks(6).tickSize(M.l+M.r-W));
+  const mx=T?0:d3.median(P,px),my=T?0:d3.median(P,py);
+  s.append('path').attr('d',`M${x(mx)},${M.t}V${H-M.b}M${M.l},${y(my)}H${W-M.r}`).attr('fill','none').attr('stroke',css('mute')).attr('stroke-dasharray','4 4').attr('opacity',.6);
+  const tx=(t,xx,yy,a)=>s.append('text').attr('class','lab').attr('x',xx).attr('y',yy).attr('text-anchor',a||'start').text(t);
+  tx(T?'← flat stronger · mountain stronger →':'Consistency: 1 = same relative result every stage, 0 = all or nothing',(M.l+W-M.r)/2,H-8,'middle');
+  tx(T?'time trial stronger ↑':'Level (shrunk mean finishing percentile)',0,0).attr('transform',`translate(13,${(M.t+H-M.b)/2})rotate(-90)`).attr('text-anchor','middle');
+  if(T){tx('sprinters',M.l+6,y(0)-6);tx('climbers',W-M.r-6,y(0)-6,'end')}
+  else{tx('strong but streaky',M.l+6,M.t+12);tx('strong and steady',W-M.r-6,M.t+12,'end');tx('modest and streaky',M.l+6,H-M.b-6);tx('steady, modest level',W-M.r-6,H-M.b-6,'end')}
+  s.append('g').call(d3.brush().extent([[M.l,M.t],[W-M.r,H-M.b]]).on('end',e=>{
+    if(!e.sourceEvent)return;const k=e.sourceEvent.shiftKey;
+    if(!e.selection){if(!k&&S.sel.size){S.sel.clear();render()}return}
+    const[[x0,y0],[x1,y1]]=e.selection;if(!k)S.sel.clear();
+    P.forEach(a=>{const cx=x(px(a)),cy=y(py(a));if(cx>=x0&&cx<=x1&&cy>=y0&&cy<=y1)S.sel.add(a.r)});render();
+  }));
+  s.append('g').selectAll('circle').data(P.slice().sort((a,b)=>S.sel.has(a.r)-S.sel.has(b.r))).join('circle')
+    .attr('class',a=>'pt'+(S.sel.has(a.r)?' sel':S.sel.size?' dim':'')).attr('data-r',a=>a.r)
+    .attr('cx',a=>x(px(a))).attr('cy',a=>y(py(a))).attr('r',a=>2.4+Math.sqrt(a.n)*.42).attr('fill',a=>a.dom<0?AC:TC[a.dom])
+    .on('click',(e,a)=>{e.stopPropagation();tog(a.r)}).on('mousemove',(e,a)=>{hov(a.r);tip(e,rt(a))}).on('mouseleave',()=>{hov(null);untip()});
+  const named=S.sel.size?(S.sel.size<=12?P.filter(a=>S.sel.has(a.r)):[]):T?d3.sort(P,(a,b)=>px(a)-px(b)).filter((_,i)=>i<3||i>=P.length-3):d3.sort(P,(a,b)=>py(b)-py(a)).slice(0,6);
+  s.append('g').selectAll('text').data(named).join('text').attr('class','hl').attr('x',a=>x(px(a))+7).attr('y',a=>y(py(a))+3).text(a=>a.name);
+}
+
+function hm(){
+  const W=520,H=440,s=sv('#hmv'),L=S.hm==='lvl',act=[...S.ty].sort(),cols=act.map(t=>({k:t,n:TN[t]})).concat(L?[{k:'all',n:'Overall'}]:[]);
+  const val=(a,k)=>k==='all'?a.lv:L?(a.ty[k].n?a.ty[k].l:null):a.d[k],sk=cols.some(c=>c.k===S.sort)?S.sort:'all';
+  let rows=(S.sel.size?V.filter(a=>S.sel.has(a.r)):V).slice().sort((a,b)=>(val(b,sk)??-9)-(val(a,sk)??-9));const tot=rows.length;rows=rows.slice(0,28);
+  $('#hh').textContent=L?'Shrunk mean finishing percentile per terrain (1 = always first). Click a column to sort.':'Teal: stronger than the rider’s own average; brown: weaker. Click a column to sort. Shows your selection, or the top riders of the filtered peloton.';
+  if(!rows.length){s.append('text').attr('x',W/2).attr('y',H/2).attr('text-anchor','middle').text('No riders to show');return}
+  const L0=150,top=44,cw=(W-L0-34)/cols.length,rh=Math.min(21,(H-top-18)/rows.length),c0=css('band'),c1='#1f6f78',c2='#a8612a';
+  const cs=L?d3.scaleSequential([.25,.85],d3.interpolateRgb(c0,c1)).clamp(true):d3.scaleDiverging([-.3,0,.3],t=>t<.5?d3.interpolateRgb(c2,c0)(t*2):d3.interpolateRgb(c0,c1)((t-.5)*2)).clamp(true);
+  s.selectAll('text.th').data(cols).join('text').attr('class','th').attr('x',(c,i)=>L0+i*cw+cw/2).attr('y',top-14).attr('text-anchor','middle').text(c=>c.n+(c.k===sk?' ▾':'')).on('click',(e,c)=>{S.sort=c.k;render()});
+  s.append('text').attr('class','lab').attr('x',W-6).attr('y',top-14).attr('text-anchor','end').text('stages');
+  const g=s.selectAll('g.row').data(rows,a=>a.r).join('g').attr('class',a=>'row'+(S.sel.has(a.r)?' sel':'')).attr('data-r',a=>a.r)
+    .attr('transform',(a,i)=>`translate(0,${top+i*rh})`).on('click',(e,a)=>tog(a.r)).on('mousemove',(e,a)=>hov(a.r)).on('mouseleave',()=>hov(null));
+  g.append('rect').attr('class','bg').attr('width',W).attr('height',rh);
+  g.append('text').attr('x',4).attr('y',rh/2+4).text(a=>a.name.length>24?a.name.slice(0,23)+'…':a.name);
+  g.append('text').attr('class','lab').attr('x',W-6).attr('y',rh/2+4).attr('text-anchor','end').text(a=>a.n);
+  cols.forEach((c,i)=>{
+    const cg=g.append('g').attr('transform',`translate(${L0+i*cw},0)`);
+    cg.append('rect').attr('x',1).attr('y',1).attr('width',cw-2).attr('height',rh-2).attr('rx',2).attr('fill',a=>{const v=val(a,c.k);return v==null?'none':cs(v)})
+      .on('mousemove',(e,a)=>{const v=val(a,c.k);e.stopPropagation();hov(a.r);tip(e,v==null?`<b>${esc(a.name)}</b><br>no ${c.n.toLowerCase()} result`:`<b>${esc(a.name)}</b> · ${c.n.toLowerCase()}<br>${L||c.k==='all'?'level':'specialisation'} ${(L||c.k==='all'?f2:sg)(v)}${c.k==='all'?'':`<br>level ${f2(a.ty[c.k].l)} ± ${f2(1.96*a.ty[c.k].sd)} · ${a.ty[c.k].n} stages`}`)}).on('mouseleave',untip);
+    cg.append('text').attr('x',cw/2).attr('y',rh/2+4).attr('text-anchor','middle').style('pointer-events','none').style('fill',a=>{const v=val(a,c.k);return v!=null&&d3.hsl(cs(v)).l<.55?'#fff':'#23272b'}).text(a=>{const v=val(a,c.k);return v==null?'':(L?f2:sg)(v)});
+  });
+  if(tot>28)s.append('text').attr('class','lab').attr('x',4).attr('y',H-4).text(`Showing 28 of ${tot}. Narrow the selection or raise the minimum stages.`);
+}
+
+function cr(){
+  const W=640,H=300,M={l:42,r:100,t:12,b:28},s=sv('#cr'),yrs=d3.range(Y0,Y1+1),x=d3.scaleLinear([Y0-.5,Y1+.5],[M.l,W-M.r]),y=d3.scaleLinear([0,1],[H-M.b,M.t]);
+  const pt=s.append('defs').append('pattern').attr('id','hat').attr('width',6).attr('height',6).attr('patternUnits','userSpaceOnUse').attr('patternTransform','rotate(45)');
+  pt.append('line').attr('y2',6).attr('stroke',css('line')).attr('stroke-width',2);
+  yrs.filter(v=>!S.yrs.has(v)).forEach(v=>s.append('rect').attr('x',x(v-.5)).attr('y',M.t).attr('width',x(v+.5)-x(v-.5)).attr('height',H-M.t-M.b).attr('fill','url(#hat)').append('title').text(D.years.includes(v)?v+': filtered out':v+': edition view only (stage-level results not loaded)'));
+  s.append('g').attr('class','ax').attr('transform',`translate(0,${H-M.b})`).call(d3.axisBottom(x).tickValues(yrs).tickFormat(d3.format('d')).tickSize(0));
+  s.append('g').attr('class','ax').attr('transform',`translate(${M.l},0)`).call(d3.axisLeft(y).ticks(5).tickSize(M.l+M.r-W));
+  s.append('text').attr('class','lab').attr('transform',`translate(12,${(M.t+H-M.b)/2})rotate(-90)`).attr('text-anchor','middle').text('Mean finishing percentile');
+  const m=new Map();for(const[r,yr,t,p,k_,s_,ag_,tm_]of D.rows){if(!okR(yr,t,ag_,tm_))continue;const k=yr*1e5+r,a=m.get(k)||[0,0];a[0]+=p;a[1]++;m.set(k,a)}
+  const mean=(yr,r,n0)=>{const a=m.get(yr*1e5+r);return a&&a[1]>=n0?a[0]/a[1]:null};
+  const band=yrs.map(yr=>{const v=[];if(S.yrs.has(yr))for(const r of RM.keys()){const q=mean(yr,r,6);if(q!=null)v.push(q)}v.sort(d3.ascending);return v.length>9?{yr,a:d3.quantile(v,.25),b:d3.quantile(v,.5),c:d3.quantile(v,.75)}:{yr}});
+  s.append('path').attr('d',d3.area().defined(d=>d.a!=null).x(d=>x(d.yr)).y0(d=>y(d.a)).y1(d=>y(d.c))(band)).attr('fill',css('band'));
+  s.append('path').attr('d',d3.line().defined(d=>d.b!=null).x(d=>x(d.yr)).y(d=>y(d.b))(band)).attr('fill','none').attr('stroke',css('mute')).attr('stroke-dasharray','3 3');
+  const ids=[...S.sel].slice(0,8),ln=d3.line().defined(d=>d.v!=null).x(d=>x(d.yr)).y(d=>y(d.v));
+  if(!ids.length)s.append('text').attr('class','lab').attr('x',(M.l+W-M.r)/2).attr('y',H/2).attr('text-anchor','middle').text('Select riders to trace them across Tours');
+  ids.forEach(r=>{
+    const pts=yrs.map(yr=>({yr,v:S.yrs.has(yr)?mean(yr,r,3):null,n:(m.get(yr*1e5+r)||[0,0])[1]})),c=col(r),g=s.append('g').attr('data-r',r);
+    g.append('path').attr('class','ln').attr('d',ln(pts)).attr('stroke',c);
+    g.selectAll('circle').data(pts.filter(d=>d.v!=null)).join('circle').attr('cx',d=>x(d.yr)).attr('cy',d=>y(d.v)).attr('r',d=>2+Math.sqrt(d.n)*.5).attr('fill',c)
+      .on('mousemove',(e,d)=>tip(e,`<b>${esc(D.riders[r])}</b><br>${d.yr}: ${f2(d.v)} over ${d.n} stages`)).on('mouseleave',untip);
+    const l=pts.filter(d=>d.v!=null).pop();if(l)g.append('text').attr('x',x(l.yr)+8).attr('y',y(l.v)+4).style('fill',c).style('font-weight',600).text(D.riders[r]);
+  });
+}
+
+function cards(){
+  const ids=S.sel.size?[...S.sel].slice(0,3):S.hov!=null?[S.hov]:[];
+  $('#cards').innerHTML=ids.length?ids.map(r=>{
+    const a=RM.get(r);if(!a)return'';const act=[...S.ty].sort().filter(t=>a.ty[t].n>0);
+    return `<div class="card" style="--c:${col(r)}"><h3>${esc(a.name)}</h3><div class="kv"><span><b>${a.n}</b> stages</span><span><b>${a.w}</b> wins</span><span>top-10 <b>${f0(a.t10/a.n)}</b></span><span>level <b>${f2(a.lv)}</b> ± ${f2(1.96*a.sd)}</span><span>consistency <b>${a.cons==null?'–':f2(a.cons)}</b></span><span>peak <b>${f2(a.pk)}</b></span></div><div class="kv">${a.dom<0?'All-rounder':TH[a.dom]}</div>`+
+    act.map(t=>`<div class="tb"><span><i class="dot" style="background:${TC[t]}"></i>${TN[t]}</span><div class="tr"><i style="width:${a.ty[t].l*100}%;background:${TC[t]}"></i><b style="left:${Math.max(0,a.ty[t].l-1.96*a.ty[t].sd)*100}%;width:${Math.min(1,3.92*a.ty[t].sd)*100}%"></b></div><span>${f2(a.ty[t].l)} · n=${a.ty[t].n}</span></div>`).join('')+'</div>';
+  }).join(''):'<p class="empty">Select up to three riders to compare their profiles side by side. Hover a dot to preview one.</p>';
+}
+function bar(){
+  const b=d3.select('#bar'),ids=[...S.sel];b.html('');
+  b.append('button').attr('type','button').attr('class','undo').attr('disabled',HS.length>1?null:'').attr('title','Undo the last selection change (Ctrl+Z)').text('↶ Undo').on('click',undo);
+  if(!ids.length){b.append('span').text('Nothing selected. Click a dot, a heatmap row or a name in the Edition panel; drag a box on the landscape (shift adds).');return}
+  b.append('span').text(`${ids.length} selected`);
+  b.selectAll('button.chip').data(ids.slice(0,10)).join('button').attr('type','button').attr('class','chip').text(r=>D.riders[r]+' ×').on('click',(e,r)=>tog(r));
+  if(ids.length>10)b.append('span').text(`+${ids.length-10} more`);
+  b.append('button').attr('type','button').attr('class','clr').text('Clear all').on('click',()=>{S.sel.clear();render()});
+}
+function ctl(){
+  if(S.ax==='tp'&&S.ty.size<4)S.ax='lc';
+  const seg=(id,data,on,dis,fn,txt)=>d3.select(id).selectAll('button').data(data).join('button').html(txt).attr('aria-pressed',d=>on(d)).attr('disabled',d=>dis(d)?'':null).on('click',(e,d)=>fn(d));
+  seg('#yc',d3.range(Y0,Y1+1),y=>S.yrs.has(y),y=>!D.years.includes(y),y=>{S.yrs.has(y)?S.yrs.size>1&&S.yrs.delete(y):S.yrs.add(y);upd()},y=>y).attr('title',y=>D.years.includes(y)?null:'Edition view only: stage-level results are not loaded for this year');
+  seg('#tc',[0,1,2,3],t=>S.ty.has(t),()=>false,t=>{S.ty.has(t)?S.ty.size>1&&S.ty.delete(t):S.ty.add(t);upd()},t=>`<i class="dot" style="background:${TC[t]}"></i>${TN[t]}`);
+  seg('#ax',[['lc','Level × consistency'],['tp','Terrain plane']],d=>S.ax===d[0],d=>d[0]==='tp'&&S.ty.size<4,d=>{S.ax=d[0];render()},d=>d[1]).attr('title',d=>d[0]==='tp'&&S.ty.size<4?'Needs all four stage types':null);
+  seg('#hmc',[['spec','Specialisation'],['lvl','Level']],d=>S.hm===d[0],()=>false,d=>{S.hm=d[0];render()},d=>d[1]);
+  $('#mv').textContent=S.minN;
+}
+function render(nt){
+  if(!nt)track();
+  V=R.filter(a=>a.n>=S.minN&&RF(a));ctl();ctl2();bar();
+  $('#sub').innerHTML=`Men’s Tour de France ${Y0}–${Y1} · <b>${V.length}</b> riders with at least ${S.minN} stages · <b>${NR.toLocaleString('en')}</b> stage results`;
+  covline();document.querySelectorAll('.x').forEach(b=>{b.hidden=!S.sel.size});
+  sc();hm();cr();cards();ed();wk();jr();
+}
+function upd(){R=calc();RM=new Map(R.map(a=>[a.r,a]));S.sel.forEach(r=>{if(!RM.has(r))S.sel.delete(r)});render()}
+
+Object.assign(S,{q:'',nat:'',team:'',age:0,act:'all',ed:Math.max(...D.awYears)});
+const AG=[[0,99],[0,24],[25,28],[29,32],[33,99]],AGL=['All ages','≤ 24','25–28','29–32','33+'],YL=Math.max(...D.years),NK=new Map(),
+JC={y:'#f7d117',g:'#2fa84f',k:'#e0343c',w:'#cfd6e0',c:'#d3202f'},JN={y:'Yellow',g:'Green',k:'Polka-dot',w:'White',c:'Most combative'},FT=['Bunch sprint','Reduced sprint','Break / small group','Solo'];
+let MU=0,TAU=0,NE=0,REL=0;
+const kk=n=>(String(n).replace(/[øØłŁđĐðÐßæÆœŒ]/g,c=>({'ø':'o','Ø':'o','ł':'l','Ł':'l','đ':'d','Đ':'d','ð':'d','Ð':'d','ß':'ss','æ':'ae','Æ':'ae','œ':'oe','Œ':'oe'}[c])).normalize('NFKD').replace(/[^\x00-\x7f]/g,'').toLowerCase().match(/[a-z]+/g)||[]).sort().join(' ');
+D.riders.forEach((n,i)=>NK.set(kk(n),i));
+const EN=D.en,BK=(y,s)=>{const r=D.ed[y].rest;return s<=r[0]?0:s<=r[1]?1:2},HS=[[]];
+function track(){const c=[...S.sel],l=HS[HS.length-1];if(c.join()!==l.join()){HS.push(c);if(HS.length>60)HS.shift()}}
+function undo(){if(HS.length>1){HS.pop();S.sel=new Set(HS[HS.length-1]);render(true)}}
+const SUR=n=>{const t=String(n).split(' ');return t.length>1?t.slice(1).join(' '):String(n)};
+const TS=n=>String(n).replace(/\b(team|racing|cycling)\b/gi,' ').replace(/[|–-]/g,' ').trim().split(/\s+/)[0]||'Team';
+const fmt=s=>{s=Math.round(s);const h=s/3600|0,m=(s%3600)/60|0,r=s%60,z=v=>String(v).padStart(2,'0');return h?`${h}h ${z(m)}′${z(r)}″`:m?`${m}′${z(r)}″`:`${r}″`};
+const DT=(y,s)=>{const[d,m]=s.split('-').map(Number);return new Date(Date.UTC(y,m-1,d)).toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short',timeZone:'UTC'})};
+const tally=a=>{const m=new Map();a.forEach(n=>{if(n)m.set(n,(m.get(n)||0)+1)});return[...m].sort((x,y)=>y[1]-x[1])};
+const SP=['#1f5fa8','#a63d8f','#0f7b6c','#b25c00','#6b4fa0'],SG='#5d636b',TT=['t0','t1','t2','t3','t4'];
+const okR=(y,t,a,tm)=>S.yrs.has(y)&&S.ty.has(t)&&(!S.age||(a>0&&a>=AG[S.age][0]&&a<=AG[S.age][1]))&&(S.team===''||tm===+S.team);
+const RF=a=>kk(S.q).split(' ').filter(Boolean).every(w=>kk(a.name).includes(w))&&(!S.nat||D.nat[a.r]===S.nat)&&(S.act==='all'||(D.last[a.r]>=YL)===(S.act==='act'));
+function calc2(L){
+  const M=new Map(L.map(a=>[a.r,a]));L.forEach(a=>a.wk=[[],[],[]]);
+  for(const[r,y,t,p,k,s,ag,tm]of D.rows){if(!okR(y,t,ag,tm))continue;const a=M.get(r);if(a)a.wk[BK(y,s)].push(p-a.ty[t].l)}
+  for(const a of L){a.w3=a.wk.map(e=>({n:e.length,m:d3.mean(e)||0,v:e.length>1?d3.variance(e):0}));const u=a.w3[0],z=a.w3[2];a.dl=u.n>=4&&z.n>=4?z.m-u.m:null;a.se2=a.dl==null?null:u.v/u.n+z.v/z.n;a.ds=null}
+  const E=L.filter(a=>a.dl!=null);NE=E.length;MU=NE?d3.mean(E,a=>a.dl):0;
+  const t2=NE>2?Math.max(0,d3.variance(E,a=>a.dl)-d3.mean(E,a=>a.se2)):0;TAU=Math.sqrt(t2);REL=NE?t2/(t2+d3.mean(E,a=>a.se2)):0;
+  E.forEach(a=>{const B=t2/(t2+a.se2)||0;a.ds=MU+B*(a.dl-MU);a.dsd=Math.sqrt(B*a.se2)});
+}
+function ctl2(){
+  const f=(id,o,v,fn)=>{const s=d3.select(id);if(!s.node().options.length)s.selectAll('option').data(o).join('option').attr('value',d=>d[0]).attr('title',d=>d[2]||null).text(d=>d[1]);s.property('value',v).on('change',e=>{fn(e.target.value);upd()})};
+  f('#nt',[['','All'],...Object.entries(D.natn).sort((a,b)=>a[1].localeCompare(b[1]))],S.nat,v=>S.nat=v);
+  f('#tm',[['','All projects'],...D.teams.map((n,i)=>[i,n,D.tal[i].join(' · ')])],S.team,v=>S.team=v);
+  f('#ag',AGL.map((n,i)=>[i,n]),S.age,v=>S.age=+v);
+  d3.select('#st').selectAll('button').data([['all','All'],['act','Rode '+YL],['ret','Not in '+YL]]).join('button').text(d=>d[1]).attr('aria-pressed',d=>S.act===d[0]).on('click',(e,d)=>{S.act=d[0];render()});
+  $('#q').oninput=e=>{S.q=e.target.value;render()};
+}
+function ed(){
+  const y=S.ed,E=D.ed[y],A=D.aw[y]||{},gc=E.gc,st=E.st,nm=i=>i<0?'':EN[i],L=D.lay[y]||{};
+  const ys=d3.select('#eys');ys.selectAll('*').remove();
+  D.awYears.forEach(v=>{const b=ys.append('button').attr('type','button').attr('class','yb').attr('aria-pressed',v===y).attr('title',`${v}: ${D.lay[v].ranks?'stage-level results loaded':'edition view only'}`).on('click',()=>{S.ed=v;render()});
+    b.append('b').text(v);b.append('span').text(SUR(D.aw[v].y||''));b.append('i').attr('class',D.lay[v].ranks?'on':'').attr('aria-hidden','true')});
+  const wins=tally(st.filter(r=>r[1]!==4).map(r=>nm(r[2]))),yel=tally(st.map(r=>nm(r[4]))),topW=wins.filter(w=>w[1]===(wins[0]||[0,0])[1]);
+  const m2=gc[1]?gc[1][2]:null,h=d3.select('#ehero');h.selectAll('*').remove();
+  h.append('div').attr('class','k').text(`${y} · ${E.km.toLocaleString('en')} km · ${st.length} stages`);
+  h.append('div').attr('class','n lk').attr('data-n',A.y||'').text(A.y||'—');
+  h.append('div').attr('class','s').text(m2!=null?`Won by ${fmt(m2)} over ${SUR(nm(gc[1][0]))}`:'');
+  h.append('div').attr('class','s2').text(`${E.fin} finishers${wins.length?` · most stage wins: ${topW.slice(0,3).map(w=>SUR(w[0])).join(', ')} (${wins[0][1]})`:''}`);
+  const pd=d3.select('#epod');pd.selectAll('*').remove();
+  [1,0,2].forEach(i=>{const g=gc[i];if(!g)return;const c=pd.append('div').attr('class','pd p'+(i+1));c.append('div').attr('class','r').text(i+1);c.append('div').attr('class','n lk').attr('data-n',nm(g[0])).text(nm(g[0]));c.append('div').attr('class','t').text(nm(g[1]));c.append('div').attr('class','g').text(i?'+'+fmt(g[2]):'Winner')});
+  const jc=d3.select('#jc');jc.selectAll('*').remove();
+  const card=(c,lab,colr,txt,dn)=>{const d=jc.append('div').attr('class','jc '+c).style('--c',colr);d.append('b').text(lab);d.append('span').attr('class',dn?'lk':null).attr('data-n',dn||null).text(txt||'—')};
+  ['y','g','k','w','c'].forEach(c=>card(c,JN[c],JC[c],A[c],A[c]));
+  card('','Most stage wins','#8d9aae',wins.length?topW.slice(0,2).map(w=>w[0]).join(' · ')+' · '+wins[0][1]:'',topW.length===1?topW[0][0]:null);
+  card('','Stages finished in yellow','#8d9aae',yel.length?yel.slice(0,2).map(w=>`${SUR(w[0])} ${w[1]}`).join(' · '):'',null);
+  {const W=Math.round(Math.min(520,Math.max(300,$('#gcv').parentNode.clientWidth||520))),s=sv('#gcv').attr('viewBox',`0 0 ${W} 262`),rh=23,M={l:Math.round(W*.34),r:74,t:6},mx=d3.max(gc,g=>g[2])||1,x=d3.scaleLinear([0,mx],[M.l,W-M.r]),cm=Math.floor((M.l-28)/5.6);
+   gc.forEach((g,i)=>{const yy=M.t+i*rh,n=nm(g[0]);
+     s.append('text').attr('class','lab').attr('x',16).attr('y',yy+15).attr('text-anchor','end').text(i+1);
+     s.append('text').attr('class','lk').attr('data-n',n).attr('x',24).attr('y',yy+15).text(n.length>cm?n.slice(0,cm-1)+'…':n);
+     s.append('rect').attr('x',M.l).attr('y',yy+4).attr('height',rh-9).attr('rx',2).attr('width',i?Math.max(3,x(g[2])-M.l):4).attr('fill',i?css('mute'):'#f7d117').attr('stroke',i?'none':css('ink'));
+     s.append('text').attr('x',(i?x(g[2]):M.l+4)+6).attr('y',yy+15).text(i?'+'+fmt(g[2]):'')});
+   s.append('text').attr('class','lab').attr('x',M.l).attr('y',M.t+gc.length*rh+12).text('Time behind the winner, final classification')}
+  {const W=Math.round(Math.min(520,Math.max(300,$('#mgv').parentNode.clientWidth||520))),s=sv('#mgv').attr('viewBox',`0 0 ${W} 262`),H=262,M={l:40,r:12,t:22,b:30},yrs=D.awYears,mg=v=>{const g=D.ed[v].gc;return g[1]?g[1][2]:0},mx=d3.max(yrs,mg)*1.12,
+      x=d3.scalePoint(yrs,[M.l+8,W-M.r-8]),yy=d3.scaleLinear([0,mx],[H-M.b,M.t]);
+   s.append('g').attr('class','ax').attr('transform',`translate(0,${H-M.b})`).call(d3.axisBottom(x).tickFormat(d3.format('d')).tickSize(0));
+   s.append('g').attr('class','ax').attr('transform',`translate(${M.l},0)`).call(d3.axisLeft(yy).tickValues(d3.range(0,mx,120)).tickFormat(v=>v/60+'′').tickSize(M.l+M.r-W));
+   s.append('text').attr('class','lab').attr('transform',`translate(11,${(M.t+H-M.b)/2})rotate(-90)`).attr('text-anchor','middle').text('Margin over second place (min)');
+   yrs.forEach(v=>{const cur=v===y,cx=x(v),cy=yy(mg(v)),g=s.append('g').style('cursor','pointer').on('click',()=>{S.ed=v;render()}).on('mousemove',e=>tip(e,`<b>${v}</b><br>${esc(D.aw[v].y)} won by ${fmt(mg(v))}`)).on('mouseleave',untip);
+     g.append('rect').attr('x',cx-16).attr('y',M.t).attr('width',32).attr('height',H-M.t-M.b).attr('fill','transparent');
+     g.append('line').attr('x1',cx).attr('x2',cx).attr('y1',yy(0)).attr('y2',cy).attr('stroke',cur?css('ink'):css('mute')).attr('stroke-width',cur?3:1.5);
+     g.append('circle').attr('cx',cx).attr('cy',cy).attr('r',cur?8:5.5).attr('fill','#f7d117').attr('stroke',css('ink')).attr('stroke-width',cur?2.5:1);
+     g.append('text').attr('x',cx).attr('y',cy-(cur?12:9)).attr('text-anchor','middle').style('font-weight',cur?700:400).style('font-size','10px').text(W>=460||cur?fmt(mg(v)):'')})}
+  const cells=[];st.forEach(r=>{cells.push(r);if(r[0]===E.rest[0]||r[0]===E.rest[1])cells.push(null)});
+  const cols=cells.map(c=>c?'minmax(0,1fr)':'16px').join(' '),rb=d3.select('#rb').style('--cols',cols),yb=d3.select('#yb').style('--cols',cols);rb.selectAll('*').remove();yb.selectAll('*').remove();
+  const jk=S.jr||'y',JI={y:4,g:5,k:6,w:7},JR={y:['#f7d117','#0b1220'],g:['#2fa84f','#0b1220'],k:['#c9242d','#fff'],w:['#cfd6e0','#0b1220']};
+  d3.select('#jtitle').text(`Who wore the ${JN[jk].toLowerCase()} jersey after each stage`);
+  const jt=d3.select('#jtab');jt.selectAll('*').remove();['y','g','k','w'].forEach(c=>jt.append('button').attr('type','button').attr('aria-pressed',c===jk).text(JN[c]).on('click',()=>{S.jr=c;render(true)}));
+  const hold=st.map(r=>nm(r[JI[jk]])),tl=tally(hold),fw=kk(A[jk]||''),oth=tl.map(w=>w[0]).filter(n=>kk(n)!==fw).slice(0,SP.length),
+    jcol=n=>!n?['var(--band)','var(--ink)']:kk(n)===fw?JR[jk]:oth.includes(n)?[SP[oth.indexOf(n)],'#fff']:[SG,'#fff'];
+  cells.forEach(r=>{
+    if(!r){rb.append('div').attr('class','rs').text('rest');yb.append('div').attr('class','rs');return}
+    const[s,t,w,wt,yl,gr,pk,wh,f,m,k,dt]=r,dis=E.dis.includes(s),terr=t===4?'Team time trial':t<0?'Terrain unknown':TN[t]+(t===3?'':' stage'),when=dt?DT(y,dt):'',who=nm(w),team=t===4?'':nm(wt),ylw=nm(yl),hd=nm(r[JI[jk]]);
+    const lines=[`Stage ${s}${when?' · '+when:''}`,terr+(dis?' (label disputed between sources)':''),w>=0?'Winner: '+who+(team?' ('+team+')':''):'No stage winner recorded (stage stopped)'];
+    if(f>=0)lines.push(`${FT[f]} · ${k} riders in the winner’s time · gap ${m} s`);
+    if(ylw)lines.push('Yellow after the stage: '+ylw);
+    const tile=rb.append('div').attr('class','st '+(t<0?'tx':TT[t])+(dis?' dis':'')).attr('tabindex',0).attr('role','img').attr('aria-label',lines.join('. ')).attr('data-tip',`<b>${esc(lines[0])}</b><br>${lines.slice(1).map(esc).join('<br>')}`);
+    tile.append('span').attr('class','sn').text(s);tile.append('span').attr('class','sw').text(w<0?'—':t===4?TS(who):SUR(who));if(f>=0)tile.append('small').text('SRB1'[f]);
+    const jc_=jcol(hd);yb.append('div').attr('class','yc').style('background',jc_[0]).style('color',jc_[1]).attr('data-tip',`<b>After stage ${s}</b><br>${JN[jk]}: ${esc(hd||'—')}`).text(hd?SUR(hd).slice(0,3).toUpperCase():'')});
+  const lg=d3.select('#ylg');lg.selectAll('*').remove();
+  tl.slice(0,6).forEach(([n,c])=>{const s=lg.append('span');s.append('i').style('background',jcol(n)[0]);s.append('b').text(SUR(n));s.append('span').text(' · '+c)});
+  if(!tl.length)lg.append('span').text('No holder recorded for this jersey.');
+  const tg=d3.select('#tlg');tg.selectAll('*').remove();
+  [['#3f9b62','Flat'],['#dd8f2d','Hilly'],['#c2392f','Mountain'],['#2e6fb7','Time trial'],['#7b5ea7','Team time trial']].forEach(([c,n])=>{const s=tg.append('span');s.append('i').style('background',c);s.append('span').text(n)});
+  tg.append('span').append('i').attr('class','dsh');tg.append('span').text('terrain disputed between sources');
+  d3.selectAll('#edp .lk').each(function(){const i=NK.get(kk(this.dataset.n||'')),ok=i!=null&&RM.has(i);d3.select(this).classed('on',ok).attr('title',ok?'Select this rider in the other panels':null)});
+  $('#enote').textContent=(L.ranks?`Stage-level results for ${y} are loaded, so the rider panels below can use this edition (Editions filter). `:`${y} is shown from classification, jersey and stage-winner records only; its stage-level results are not loaded, so the rider panels below do not use it. `)+(L.times?'Finish letters: S bunch sprint · R reduced sprint · B break or small group · 1 solo (≥ 5 s), from stage times. ':'')+'Tile colour: terrain; dashed outline: terrain label disputed between sources; ribbon: holder of the selected jersey after each stage.';
+}
+$('#edp').addEventListener('click',e=>{const t=e.target.closest('[data-n]');if(!t)return;const i=NK.get(kk(t.dataset.n||''));if(i!=null&&RM.has(i))tog(i)});
+$('#edp').addEventListener('mousemove',e=>{const t=e.target.closest('[data-tip]');t?tip(e,t.dataset.tip):untip()});
+$('#edp').addEventListener('mouseleave',untip);
+function covline(){
+  const c=d3.select('#covl');c.selectAll('*').remove();c.append('span').attr('class','cl').text('Data coverage');
+  D.awYears.forEach(y=>{const s=c.append('span').attr('class','ct').attr('title',`${y}: ${D.lay[y].ranks?'stage-level results and edition view':'edition view only'}`);s.append('b').text(y);s.append('i').attr('class',D.lay[y].ranks?'on':'')});
+  c.append('span').attr('class','cl').text('filled: stage-level results loaded · outlined: edition view only');
+}
+function cvTable(){
+  const t=d3.select('#cvt');t.selectAll('*').remove();const tb=t.append('table').attr('class','cvt'),hd=tb.append('thead').append('tr');
+  ['Edition','Edition view','Stage-level results','Finish types (times)','Ages'].forEach(x=>hd.append('th').text(x));
+  const yn=(r,v)=>r.append('td').append('span').attr('class','pill '+(v?'y':'n')).text(v?'yes':'no');
+  const bd=tb.append('tbody');D.awYears.forEach(y=>{const r=bd.append('tr'),l=D.lay[y];r.append('td').text(y);yn(r,true);yn(r,l.ranks);yn(r,l.times);yn(r,l.ages)});
+  const on=D.awYears.filter(y=>D.lay[y].ranks);
+  $('#covp').textContent=`The Edition panel covers all ${D.awYears.length} editions (${D.awYears[0]}–${D.awYears[D.awYears.length-1]}). The rider panels need stage-level results, which are loaded for ${on.join(', ')}. Other editions can be added with the local LeTourDataSet run described in docs/LOCAL_DATA_RUN.md; the build then picks them up automatically.`;
+}
+function jr(){
+  const A=D.aw[S.ed];if(!A||!S.yrs.has(S.ed))return;const m=new Map();
+  for(const c of['c','w','k','g','y']){const i=NK.get(kk(A[c]||''));if(i!=null)m.set(i,JC[c])}
+  d3.selectAll('#sc circle.pt').each(function(a){const c=m.get(a.r);if(c)d3.select(this).style('stroke',c).style('stroke-width',3.4).style('fill-opacity',1)});
+}
+function wk(){
+  const W=520,H=330,M={l:44,r:122,t:14,b:28},s=sv('#wkv'),E=V.filter(a=>a.ds!=null);
+  $('#wkn').textContent=NE>2?`${NE} riders qualify (≥ 4 stages in weeks 1 and 3). Typical true spread of the week 3 − week 1 change: ±${(TAU*100).toFixed(1)} pts; reliability of the ranking ${f0(REL)}. Weeks are the blocks between rest days. Lines: mean result vs own terrain level, per week.`:'Not enough riders with ≥ 4 stages in weeks 1 and 3 under these filters.';
+  if(E.length<3){s.append('text').attr('x',W/2).attr('y',H/2).attr('text-anchor','middle').text('No riders to show');return}
+  const sorted=d3.sort(E,a=>a.ds),P=S.sel.size?E.filter(a=>S.sel.has(a.r)).slice(0,8):[...sorted.slice(0,4),...sorted.slice(-4)];
+  if(!P.length){s.append('text').attr('x',W/2).attr('y',H/2).attr('text-anchor','middle').text('Selected riders do not qualify');return}
+  const x=d3.scalePoint([0,1,2],[M.l,W-M.r]),vv=P.flatMap(a=>a.w3.filter(q=>q.n).map(q=>q.m*100)),y=d3.scaleLinear([Math.min(-5,d3.min(vv)-2),Math.max(5,d3.max(vv)+2)],[H-M.b,M.t]);
+  s.append('g').attr('class','ax').attr('transform',`translate(0,${H-M.b})`).call(d3.axisBottom(x).tickFormat(i=>['Week 1','Week 2','Week 3'][i]).tickSize(0));
+  s.append('g').attr('class','ax').attr('transform',`translate(${M.l},0)`).call(d3.axisLeft(y).ticks(6).tickSize(M.l+M.r-W));
+  s.append('path').attr('d',`M${M.l},${y(0)}H${W-M.r}`).attr('stroke',css('mute')).attr('stroke-dasharray','4 4');
+  s.append('text').attr('class','lab').attr('transform',`translate(12,${(M.t+H-M.b)/2})rotate(-90)`).attr('text-anchor','middle').text('Result vs own terrain level (percentile pts)');
+  P.forEach(a=>{
+    const c=S.sel.size?col(a.r):a.ds>MU?'#2fa84f':'#e0343c',pts=a.w3.map((q,i)=>q.n?[x(i),y(q.m*100)]:null).filter(Boolean),
+    h=e=>tip(e,`<b>${esc(a.name)}</b><br>change week 1→3 vs peloton: ${sg((a.ds-MU)*100)} ± ${(196*a.dsd).toFixed(0)} pts<br>stages: ${a.w3.map(q=>q.n).join(' / ')}`);
+    s.append('path').attr('d',d3.line()(pts)).attr('class','ln').attr('stroke',c).on('mousemove',h).on('mouseleave',untip);
+    s.selectAll(null).data(pts).join('circle').attr('cx',d=>d[0]).attr('cy',d=>d[1]).attr('r',3.4).attr('fill',c);
+    const l=pts[pts.length-1];s.append('text').attr('class','hl').attr('x',l[0]+7).attr('y',l[1]+4).style('fill',c).style('font-weight',600).text(a.name).on('mousemove',h).on('mouseleave',untip);
+  });
+}
+$('#lg').innerHTML=TN.map((n,i)=>`<i class="dot" style="background:${TC[i]}"></i>${n}`).join(' &nbsp; ')+` &nbsp; <i class="dot" style="background:${AC}"></i>All-rounder`;
+$('#mn').addEventListener('input',e=>{S.minN=+e.target.value;render()});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&S.sel.size){S.sel.clear();render()}else if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='z'&&!/INPUT|SELECT|TEXTAREA/.test(document.activeElement.tagName)){e.preventDefault();undo()}});
+document.addEventListener('click',e=>{if(e.target.closest('.x')){S.sel.clear();render()}});
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change',render);
+$('.ftog').addEventListener('click',()=>{const o=$('#fctl').classList.toggle('open');$('.ftog').setAttribute('aria-expanded',o)});let RT;addEventListener('resize',()=>{clearTimeout(RT);RT=setTimeout(()=>render(true),150)});
+cvTable();upd();
+{const p=R.filter(a=>a.n>=40&&a.d.every(v=>v!=null));
+ if(p.length>2){[d3.greatest(p,a=>a.d[2]-a.d[0]),d3.least(p,a=>a.d[2]-a.d[0]),d3.greatest(p,a=>a.d[3])].forEach(a=>S.sel.add(a.r));render()}}
+</script>
+</body>
+</html>

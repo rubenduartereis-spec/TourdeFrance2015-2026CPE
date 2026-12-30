@@ -1,0 +1,323 @@
+place,lat,lon,source,reference,anchor,anchor_lat,anchor_lon,max_km,note
+Utrecht,52.091,5.122,geonames,Utrecht|NL|0344,,,,,
+Zeeland,51.6269,3.7003,wikipedia,Neeltje Jans,Kamperland|NL|1695,51.572,3.704,9,"Neeltje Jans island, Eastern Scheldt barrier (the source says only Zeeland)"
+Antwerp,51.220,4.400,geonames,Antwerp|BE|VAN,,,,,
+Huy,50.519,5.233,geonames,Huy|BE|WLG,,,,,
+Seraing,50.584,5.501,geonames,Seraing|BE|WLG,,,,,
+Cambrai,50.176,3.235,geonames,Cambrai|FR|59,,,,,
+Arras,50.293,2.782,geonames,Arras|FR|62,,,,,
+Amiens,49.900,2.300,geonames,Amiens|FR|80,,,,,
+Abbeville,50.105,1.835,geonames,Abbeville|FR|80,,,,,
+Le Havre,49.493,0.108,geonames,Le Havre|FR|76,,,,,
+Livarot,49.005,0.150,geonames,Livarot|FR|14,,,,,
+Fougères,48.352,-1.200,geonames,Fougères|FR|35,,,,,
+Rennes,48.111,-1.674,geonames,Rennes|FR|35,,,,,
+Mûr-de-Bretagne,48.201,-2.986,geonames,Mûr-de-Bretagne|FR|22,,,,,
+Vannes,47.657,-2.762,geonames,Vannes|FR|56,,,,,
+Plumelec,47.838,-2.641,geonames,Plumelec|FR|56,,,,,
+Tarbes,43.234,0.071,geonames,Tarbes|FR|65,,,,,
+La Pierre-Saint-Martin,42.9681,-0.7694,wikipedia,"La Pierre Saint-Martin (French article, cave entrance beside the resort)",Arette|FR|64,43.095,-0.717,21,resort area; the article gives no point for the station itself
+Pau,43.311,-0.356,geonames,Pau|FR|64,,,,,several GeoNames records share the name; the one in the stage's region
+Cauterets,42.889,-0.114,geonames,Cauterets|FR|65,,,,,
+Lannemezan,43.125,0.384,geonames,Lannemezan|FR|65,,,,,
+Plateau de Beille,42.7253,1.6909,wikipedia,Plateau de Beille,Ax-les-Thermes|FR|09,42.72,1.839,17,summit finish area
+Muret,43.460,1.325,geonames,Muret|FR|31,,,,,
+Rodez,44.353,2.573,geonames,Rodez|FR|12,,,,,
+Mende,44.522,3.500,geonames,Mende|FR|48,,,,,
+Valence,44.926,4.910,geonames,Valence|FR|26,,,,,several GeoNames records share the name; the one in the stage's region
+Bourg-de-Péage,45.032,5.050,geonames,Bourg-de-Péage|FR|26,,,,,
+Gap,44.559,6.079,geonames,Gap|FR|05,,,,,
+Digne-les-Bains,44.093,6.232,geonames,Digne-les-Bains|FR|04,,,,,
+Pra Loup,44.3690,6.6010,wikipedia,Pra-Loup,Barcelonnette|FR|04,44.387,6.652,7,ski resort
+Saint-Jean-de-Maurienne,45.275,6.353,geonames,Saint-Jean-de-Maurienne|FR|73,,,,,
+La Toussuire,45.2472,6.3031,wikipedia,La Toussuire,Saint-Jean-de-Maurienne|FR|73,45.275,6.353,8,ski resort
+Modane Valfréjus,45.1740,6.6534,wikipedia,Valfréjus,Modane|FR|73,45.2,6.669,6,ski resort above Modane
+Alpe d'Huez,45.0920,6.0690,hand,,Huez|FR|38,45.082,6.059,3,resort; the commune record Huez is 1.5 km away
+Sèvres - Grand Paris Seine Ouest,48.823,2.218,geonames,Sèvres|FR|92,,,,,GeoNames record has another name
+Paris Champs-Élysées,48.8700,2.3080,hand,,Paris|FR|75,48.853,2.349,6,avenue
+Mont-Saint-Michel,48.6360,-1.5110,hand,,Pontorson|FR|50,48.553,-1.508,13,abbey
+Utah Beach Sainte-Marie-du-Mont,49.4150,-1.1790,hand,,Sainte-Mère-Église|FR|50,49.41,-1.317,15,beach
+Saint-Lô,49.116,-1.090,geonames,Saint-Lô|FR|50,,,,,
+Cherbourg-en-Cotentin,49.640,-1.616,geonames,Cherbourg|FR|50,,,,,GeoNames record has another name
+Granville,48.838,-1.597,geonames,Granville|FR|50,,,,,
+Angers,47.472,-0.552,geonames,Angers|FR|49,,,,,
+Saumur,47.259,-0.078,geonames,Saumur|FR|49,,,,,
+Limoges,45.834,1.248,geonames,Limoges|FR|87,,,,,
+Le Lioran,45.0700,2.7500,hand,,Murat|FR|15,45.11,2.869,15,ski resort; the two sources disagree by 3 km in latitude
+Arpajon-sur-Cère,44.904,2.457,geonames,Arpajon-sur-Cère|FR|15,,,,,
+Montauban,44.018,1.354,geonames,Montauban|FR|82,,,,,
+L'Isle-Jourdain,43.612,1.087,geonames,L'Isle-Jourdain|FR|32,,,,,
+Lac de Payolle,42.9344,0.2972,wikipedia,Lac de Payolle,Campan|FR|65,43.017,0.177,19,lake
+Bagnères-de-Luchon,42.791,0.593,geonames,Bagnères-de-Luchon|FR|31,,,,,
+Vielha Val d'Aran,42.702,0.796,geonames,Vielha|ES|L,,,,,GeoNames record has another name
+Andorra,42.6300,1.4800,hand,,Ordino|AD|,42.556,1.533,14,"Ordino-Arcalis ski station (2016 stage 9); GeoNames has only Andorra in Teruel, Spain"
+Escaldes-Engordany,42.507,1.534,geonames,les Escaldes|AD|,,,,,GeoNames record has another name
+Revel,43.459,2.004,geonames,Revel|FR|31,,,,,several GeoNames records share the name; the one in the stage's region
+Carcassonne,43.216,2.349,geonames,Carcassonne|FR|11,,,,,
+Montpellier,43.611,3.876,geonames,Montpellier|FR|34,,,,,
+Mont Ventoux,44.1744,5.2789,wikipedia,Mont Ventoux,Bédoin|FR|84,44.124,5.18,14,summit
+Bourg-Saint-Andéol,44.373,4.644,geonames,Bourg-Saint-Andéol|FR|07,,,,,
+La Caverne du Pont-d'Arc,44.3900,4.4200,hand,,Vallon-Pont-d'Arc|FR|07,44.407,4.394,5,cave replica near Vallon-Pont-d'Arc
+Montélimar,44.555,4.755,geonames,Montélimar|FR|26,,,,,
+Villars-les-Dombes Parc des Oiseaux,46.002,5.032,geonames,Villars-les-Dombes|FR|01,,,,,GeoNames record has another name
+Bourg-en-Bresse,46.206,5.226,geonames,Bourg-en-Bresse|FR|01,,,,,
+Culoz,45.849,5.785,geonames,Culoz|FR|01,,,,,
+Moirans-en-Montagne,46.434,5.726,geonames,Moirans-en-Montagne|FR|39,,,,,
+Bern,46.948,7.447,geonames,Bern|CH|246,,,,,
+Finhaut-Emosson,46.0675,6.9322,wikipedia,Émosson Dam,Salvan|CH|2310,46.119,7.021,13,dam above Finhaut (Switzerland)
+Sallanches,45.944,6.632,geonames,Sallanches|FR|74,,,,,
+Megève,45.857,6.618,geonames,Megève|FR|74,,,,,
+Albertville,45.675,6.391,geonames,Albertville|FR|73,,,,,
+Saint-Gervais Mont-Blanc,45.891,6.717,geonames,Saint-Gervais-les-Bains|FR|74,,,,,GeoNames record has another name
+Morzine,46.181,6.707,geonames,Morzine|FR|74,,,,,
+Chantilly,49.195,2.471,geonames,Chantilly|FR|60,,,,,
+Düsseldorf,51.223,6.779,geonames,Düsseldorf|DE|051,,,,,
+Liège,50.634,5.567,geonames,Liège|BE|WLG,,,,,
+Verviers,50.589,5.862,geonames,Verviers|BE|WLG,,,,,
+Longwy,49.522,5.762,geonames,Longwy|FR|54,,,,,
+Mondorf-les-Bains,49.505,6.281,geonames,Mondorf-les-Bains|LU|1204,,,,,
+Vittel,48.201,5.948,geonames,Vittel|FR|88,,,,,
+La Planche des Belles Filles,47.7722,6.7778,wikipedia,La Planche des Belles Filles,Plancher-les-Mines|FR|70,47.761,6.743,5,summit
+Vesoul,47.626,6.143,geonames,Vesoul|FR|70,,,,,
+Troyes,48.301,4.085,geonames,Troyes|FR|10,,,,,
+Nuits-Saint-Georges,47.137,4.949,geonames,Nuits-Saint-Georges|FR|21,,,,,
+Dole,47.092,5.490,geonames,Dole|FR|39,,,,,
+Station des Rousses,46.484,6.063,geonames,Les Rousses|FR|39,,,,,GeoNames record has another name
+Nantua,46.153,5.606,geonames,Nantua|FR|01,,,,,
+Chambéry,45.566,5.921,geonames,Chambéry|FR|73,,,,,
+Périgueux,45.187,0.714,geonames,Périgueux|FR|24,,,,,
+Bergerac,44.852,0.482,geonames,Bergerac|FR|24,,,,,
+Eymet,44.667,0.399,geonames,Eymet|FR|24,,,,,
+Peyragudes,42.7900,0.4450,wikipedia,Peyragudes,Saint-Lary-Soulan|FR|65,42.817,0.322,15,ski resort
+Saint-Girons,42.985,1.146,geonames,Saint-Girons|FR|09,,,,,
+Foix,42.965,1.607,geonames,Foix|FR|09,,,,,
+Blagnac,43.637,1.390,geonames,Blagnac|FR|31,,,,,
+Laissac-Sévérac l'Église,44.381,2.823,geonames,Laissac|FR|12,,,,,GeoNames record has another name
+Le Puy-en-Velay,45.044,3.885,geonames,Le Puy-en-Velay|FR|43,,,,,
+Romans-sur-Isère,45.050,5.066,geonames,Romans-sur-Isère|FR|26,,,,,
+La Mure,44.901,5.789,geonames,La Mure|FR|38,,,,,
+Serre-Chevalier,44.9444,6.5667,wikipedia,Serre Chevalier,Saint-Chaffrey|FR|05,44.926,6.608,7,ski area
+Briançon,44.900,6.642,geonames,Briançon|FR|05,,,,,
+Izoard,44.8200,6.7353,wikipedia,Col d'Izoard,Briançon|FR|05,44.9,6.642,16,pass summit
+Embrun,44.564,6.495,geonames,Embrun|FR|05,,,,,
+Salon-de-Provence,43.642,5.095,geonames,Salon-de-Provence|FR|13,,,,,
+Marseille,43.297,5.381,geonames,Marseille|FR|13,,,,,
+Montgeron,48.705,2.450,geonames,Montgeron|FR|91,,,,,
+Noirmoutier-en-l'Île,47.005,-2.242,geonames,Noirmoutier-en-l'Île|FR|85,,,,,
+Fontenay-le-Comte,46.467,-0.806,geonames,Fontenay-le-Comte|FR|85,,,,,
+Mouilleron-Saint-Germain,46.676,-0.849,geonames,Mouilleron-en-Pareds|FR|85,,,,,GeoNames record has another name
+La Roche-sur-Yon,46.670,-1.428,geonames,La Roche-sur-Yon|FR|85,,,,,
+Cholet,47.059,-0.880,geonames,Cholet|FR|49,,,,,
+La Baule,47.292,-2.364,geonames,La Baule-Escoublac|FR|44,,,,,GeoNames record has another name
+Sarzeau,47.527,-2.770,geonames,Sarzeau|FR|56,,,,,
+Lorient,47.748,-3.372,geonames,Lorient|FR|56,,,,,
+Quimper,47.996,-4.098,geonames,Quimper|FR|29,,,,,
+Brest,48.390,-4.486,geonames,Brest|FR|29,,,,,
+Chartres,48.447,1.489,geonames,Chartres|FR|28,,,,,
+Dreux,48.736,1.366,geonames,Dreux|FR|28,,,,,
+Roubaix,50.694,3.175,geonames,Roubaix|FR|59,,,,,
+Annecy,45.909,6.126,geonames,Annecy|FR|74,,,,,
+Le Grand-Bornand,45.942,6.431,geonames,Le Grand-Bornand|FR|74,,,,,
+La Rosière Espace San Bernardo,45.6288,6.8479,wikipedia,"La Rosière, Savoie",Bourg-Saint-Maurice|FR|73,45.615,6.768,10,ski resort
+Bourg-Saint-Maurice Les Arcs,45.615,6.768,geonames,Bourg-Saint-Maurice|FR|73,,,,,GeoNames record has another name
+Le Bourg d'Oisans,45.055,6.034,geonames,Le Bourg-d'Oisans|FR|38,,,,,
+Saint-Paul-Trois-Châteaux,44.346,4.764,geonames,Saint-Paul-Trois-Châteaux|FR|26,,,,,
+Millau,44.100,3.078,geonames,Millau|FR|12,,,,,
+Saint-Lary-Soulan Col du Portet,42.8331,0.2367,wikipedia,Col de Portet,Saint-Lary-Soulan|FR|65,42.817,0.322,11,pass
+Trie-sur-Baïse,43.321,0.371,geonames,Trie-sur-Baïse|FR|65,,,,,
+Lourdes,43.095,-0.046,geonames,Lourdes|FR|65,,,,,
+Laruns,42.988,-0.427,geonames,Laruns|FR|64,,,,,
+Saint-Pée-sur-Nivelle,43.356,-1.551,geonames,Saint-Pée-sur-Nivelle|FR|64,,,,,
+Espelette,43.341,-1.448,geonames,Espelette|FR|64,,,,,
+Houilles,48.922,2.193,geonames,Houilles|FR|78,,,,,
+Brussels,50.850,4.349,geonames,Brussels|BE|BRU,,,,,
+Brussels Royal Palace,50.8420,4.3620,hand,,Brussels|BE|BRU,50.85,4.349,3,palace
+Brussels Atomium,50.8950,4.3420,hand,,Brussels|BE|BRU,50.85,4.349,8,monument
+Binche,50.412,4.165,geonames,Binche|BE|WHT,,,,,
+Épernay,49.040,3.959,geonames,Épernay|FR|51,,,,,
+Reims,49.265,4.029,geonames,Reims|FR|51,,,,,
+Nancy,48.684,6.185,geonames,Nancy|FR|54,,,,,
+Saint-Dié-des-Vosges,48.284,6.949,geonames,Saint-Dié-des-Vosges|FR|88,,,,,
+Colmar,48.081,7.356,geonames,Colmar|FR|68,,,,,several GeoNames records share the name; the one in the stage's region
+Mulhouse,47.752,7.329,geonames,Mulhouse|FR|68,,,,,
+Belfort,47.642,6.854,geonames,Belfort|FR|90,,,,,several GeoNames records share the name; the one in the stage's region
+Chalon-sur-Saône,46.781,4.854,geonames,Chalon-sur-Saône|FR|71,,,,,
+Mâcon,46.314,4.828,geonames,Mâcon|FR|71,,,,,
+Saint-Étienne,45.434,4.390,geonames,Saint-Étienne|FR|42,,,,,
+Brioude,45.294,3.384,geonames,Brioude|FR|43,,,,,
+Saint-Flour,45.034,3.093,geonames,Saint-Flour|FR|15,,,,,
+Albi,43.930,2.148,geonames,Albi|FR|81,,,,,several GeoNames records share the name; the one in the stage's region
+Toulouse,43.604,1.444,geonames,Toulouse|FR|31,,,,,
+Bagnères-de-Bigorre,43.065,0.149,geonames,Bagnères-de-Bigorre|FR|65,,,,,
+Tourmalet Barèges,42.9082,0.1451,wikipedia,Col du Tourmalet,Luz-Saint-Sauveur|FR|65,42.872,-0.003,18,pass summit
+Limoux,43.055,2.222,geonames,Limoux|FR|11,,,,,
+Foix Prat d'Albis,42.9091,1.5631,web,ariegepyrenees.com,Foix|FR|09,42.965,1.607,11,plateau above Foix
+Nîmes,43.837,4.358,geonames,Nîmes|FR|30,,,,,
+Pont du Gard,43.9470,4.5350,hand,,Remoulins|FR|30,43.94,4.566,5,aqueduct bridge
+Valloire,45.165,6.430,geonames,Valloire|FR|73,,,,,
+Tignes,45.496,6.925,geonames,Tignes|FR|73,,,,,
+Val Thorens,45.298,6.584,geonames,Val Thorens|FR|73,,,,,
+Rambouillet,48.644,1.830,geonames,Rambouillet|FR|78,,,,,
+Nice,43.703,7.266,geonames,Nice|FR|06,,,,,
+Sisteron,44.190,5.946,geonames,Sisteron|FR|04,,,,,
+Orcières-Merlette,44.6970,6.3220,wikipedia,Orcières-Merlette,Saint-Bonnet-en-Champsaur|FR|05,44.683,6.083,26,ski resort
+Privas,44.735,4.599,geonames,Privas|FR|07,,,,,
+Le Teil,44.545,4.682,geonames,Le Teil|FR|07,,,,,
+Mont Aigoual,44.1228,3.5750,wikipedia,Mont Aigoual,Valleraugue|FR|30,44.081,3.642,11,summit
+Lavaur,43.699,1.812,geonames,Lavaur|FR|81,,,,,
+Cazères-sur-Garonne,43.207,1.086,geonames,Cazères|FR|31,,,,,GeoNames record has another name
+Loudenvielle,42.7972,0.4119,wikipedia,Loudenvielle,Saint-Lary-Soulan|FR|65,42.817,0.322,11,village
+Île d'Oléron Le Château-d'Oléron,45.8900,-1.1900,hand,,Dolus-d'Oléron|FR|17,45.917,-1.267,10,town on the island
+Île de Ré Saint-Martin-de-Ré,46.203,-1.367,geonames,Saint-Martin-de-Ré|FR|17,,,,,GeoNames record has another name
+Châtelaillon-Plage,46.073,-1.088,geonames,Châtelaillon-Plage|FR|17,,,,,
+Poitiers,46.583,0.343,geonames,Poitiers|FR|86,,,,,
+Chauvigny,46.570,0.643,geonames,Chauvigny|FR|86,,,,,
+Sarran Corrèze,45.4090,1.9390,web,cartesfrance.fr and geneawiki (commune),Tulle|FR|19,45.266,1.772,28,commune
+Châtel-Guyon,45.923,3.064,geonames,Châtel-Guyon|FR|63,,,,,
+Puy Mary Cantal,45.1094,2.6761,wikipedia,Puy Mary,Murat|FR|15,45.11,2.869,21,summit
+Clermont-Ferrand,45.780,3.087,geonames,Clermont-Ferrand|FR|63,,,,,
+Lyon,45.749,4.848,geonames,Lyon|FR|69,,,,,
+Grand Colombier,45.9035,5.7616,wikipedia,Col du Grand Colombier,Culoz|FR|01,45.849,5.785,10,pass summit
+La Tour-du-Pin,45.566,5.445,geonames,La Tour-du-Pin|FR|38,,,,,
+Villard-de-Lans,45.072,5.556,geonames,Villard-de-Lans|FR|38,,,,,
+Grenoble,45.179,5.715,geonames,Grenoble|FR|38,,,,,
+Méribel Col de la Loze,45.4050,6.6019,wikipedia,Col de la Loze,Méribel|FR|73,45.415,6.565,6,pass summit
+Méribel,45.415,6.565,geonames,Méribel|FR|73,,,,,
+La Roche-sur-Foron,46.071,6.304,geonames,La Roche-sur-Foron|FR|74,,,,,
+Champagnole,46.745,5.914,geonames,Champagnole|FR|39,,,,,
+Lure,47.683,6.497,geonames,Lure|FR|70,,,,,
+Mantes-la-Jolie,48.990,1.717,geonames,Mantes-la-Jolie|FR|78,,,,,
+Landerneau,48.452,-4.252,geonames,Landerneau|FR|29,,,,,
+Perros-Guirec,48.814,-3.444,geonames,Perros-Guirec|FR|22,,,,,
+Pontivy,48.068,-2.966,geonames,Pontivy|FR|56,,,,,
+Redon,47.652,-2.084,geonames,Redon|FR|35,,,,,
+Changé,48.099,-0.790,geonames,Changé|FR|53,,,,,several GeoNames records share the name; the one in the stage's region
+Laval,48.072,-0.770,geonames,Laval|FR|53,,,,,
+Tours,47.395,0.704,geonames,Tours|FR|37,,,,,
+Châteauroux,46.812,1.694,geonames,Châteauroux|FR|36,,,,,
+Vierzon,47.222,2.068,geonames,Vierzon|FR|18,,,,,
+Le Creusot,46.807,4.416,geonames,Le Creusot|FR|71,,,,,
+Oyonnax,46.259,5.657,geonames,Oyonnax|FR|01,,,,,
+Cluses,46.063,6.575,geonames,Cluses|FR|74,,,,,
+Sorgues,44.010,4.874,geonames,Sorgues|FR|84,,,,,
+Malaucène,44.174,5.132,geonames,Malaucène|FR|84,,,,,
+Quillan,42.875,2.181,geonames,Quillan|FR|11,,,,,
+Céret,42.485,2.748,geonames,Ceret|FR|66,,,,,
+Andorra la Vella,42.508,1.521,geonames,Andorra la Vella|AD|,,,,,
+Pas de la Case,42.543,1.734,geonames,Pas de la Casa|AD|,,,,,GeoNames record has another name
+Saint-Gaudens,43.108,0.723,geonames,Saint-Gaudens|FR|31,,,,,
+Luz Ardiden,42.8856,-0.0614,wikipedia,Luz Ardiden,Luz-Saint-Sauveur|FR|65,42.872,-0.003,8,ski resort
+Mourenx,43.370,-0.630,geonames,Mourenx|FR|64,,,,,
+Libourne,44.914,-0.242,geonames,Libourne|FR|33,,,,,
+Saint-Emilion,44.893,-0.156,geonames,Saint-Émilion|FR|33,,,,,
+Chatou,48.890,2.159,geonames,Chatou|FR|78,,,,,
+Copenhagen,55.676,12.566,geonames,Copenhagen|DK|101,,,,,
+Roskilde,55.642,12.080,geonames,Roskilde|DK|265,,,,,
+Nyborg,55.313,10.790,geonames,Nyborg|DK|450,,,,,
+Vejle,55.709,9.536,geonames,Vejle|DK|630,,,,,
+Sønderborg,54.909,9.789,geonames,Sønderborg|DK|540,,,,,
+Dunkerque,51.034,2.377,geonames,Dunkirk|FR|59,,,,,GeoNames record has another name
+Calais,50.952,1.856,geonames,Calais|FR|62,,,,,
+Lille,50.634,3.055,geonames,Lille|FR|59,,,,,several GeoNames records share the name; the one in the stage's region
+Arenberg Porte du Hainaut,50.3900,3.4100,hand,,Wallers|FR|59,50.374,3.392,4,"Arenberg mine site, Wallers"
+Tomblaine,48.684,6.216,geonames,Tomblaine|FR|54,,,,,
+La Super Planche des Belles Filles,47.7722,6.7778,wikipedia,La Planche des Belles Filles,Plancher-les-Mines|FR|70,47.761,6.743,5,same summit as La Planche des Belles Filles (new gravel finish)
+Lausanne,46.516,6.633,geonames,Lausanne|CH|2225,,,,,
+Aigle,46.318,6.965,geonames,Aigle|CH|2221,,,,,
+Châtel Les Portes du Soleil,46.265,6.840,geonames,Châtel|FR|74,,,,,GeoNames record has another name
+Morzine Les Portes du Soleil,46.181,6.707,geonames,Morzine|FR|74,,,,,GeoNames record has another name
+Col du Granon Serre Chevalier,44.9628,6.6111,wikipedia,Col du Granon,Saint-Chaffrey|FR|05,44.926,6.608,7,pass
+Hautacam,42.9722,-0.0081,wikipedia,Hautacam,Argelès-Gazost|FR|65,43.003,-0.099,12,ski resort
+Castelnau-Magnoac,43.2956,0.5081,wikipedia,Castelnau-Magnoac,Trie-sur-Baïse|FR|65,43.321,0.371,16,commune
+Cahors,44.449,1.437,geonames,Cahors|FR|46,,,,,
+Lacapelle-Marival,44.729,1.925,geonames,Lacapelle-Marival|FR|46,,,,,
+Rocamadour,44.8000,1.6200,hand,,Gramat|FR|46,44.779,1.725,13,village
+Paris La Défense Arena,48.8956,2.2292,hand,,Nanterre|FR|92,48.892,2.207,4,arena
+Bilbao,43.263,-2.925,geonames,Bilbao|ES|BI,,,,,
+Vitoria-Gasteiz,42.850,-2.673,geonames,Gasteiz / Vitoria|ES|VI,,,,,GeoNames record has another name
+San Sebastián,43.313,-1.975,geonames,Donostia / San Sebastián|ES|SS,,,,,GeoNames record has another name
+Amorebieta-Etxano,43.217,-2.733,geonames,Amorebieta|ES|BI,,,,,GeoNames record has another name
+Bayonne,43.493,-1.473,geonames,Bayonne|FR|64,,,,,
+Dax,43.710,-1.054,geonames,Dax|FR|40,,,,,
+Nogaro,43.758,-0.034,geonames,Nogaro|FR|32,,,,,
+Cauterets-Cambasque,42.8900,-0.1300,hand,,Cauterets|FR|65,42.889,-0.114,3,ski area west of Cauterets
+Mont-de-Marsan,43.890,-0.497,geonames,Mont-de-Marsan|FR|40,,,,,
+Bordeaux,44.841,-0.580,geonames,Bordeaux|FR|33,,,,,
+Saint-Léonard-de-Noblat,45.837,1.490,geonames,Saint-Léonard-de-Noblat|FR|87,,,,,
+Puy de Dôme,45.7722,2.9644,hand,,Orcines|FR|63,45.782,3.012,7,summit
+Vulcania,45.8134,2.9405,wikipedia,Vulcania,Saint-Ours|FR|63,45.85,2.892,9,theme park
+Issoire,45.544,3.249,geonames,Issoire|FR|63,,,,,
+Moulins,46.565,3.332,geonames,Moulins|FR|03,,,,,
+Roanne,46.036,4.068,geonames,Roanne|FR|42,,,,,
+Belleville-en-Beaujolais,46.109,4.749,geonames,Belleville|FR|69,,,,,GeoNames record has another name
+Châtillon-sur-Chalaronne,46.118,4.957,geonames,Châtillon-sur-Chalaronne|FR|01,,,,,
+Annemasse,46.194,6.238,geonames,Annemasse|FR|74,,,,,
+Les Gets les portes du soleil,46.155,6.665,geonames,Les Gets|FR|74,,,,,GeoNames record has another name
+Passy,45.923,6.696,geonames,Passy|FR|74,,,,,
+Combloux,45.898,6.644,geonames,Combloux|FR|74,,,,,
+Courchevel,45.415,6.636,geonames,Courchevel|FR|73,,,,,
+Moûtiers,45.485,6.531,geonames,Moûtiers|FR|73,,,,,several GeoNames records share the name; the one in the stage's region
+Poligny,46.837,5.705,geonames,Poligny|FR|39,,,,,
+Le Markstein Fellering,47.9264,7.0300,wikipedia,Le Markstein,Fellering|FR|68,47.897,6.986,8,ski resort and pass
+Saint-Quentin-en-Yvelines,48.772,2.019,geonames,Saint-Quentin-en-Yvelines|FR|78,,,,,
+Florence,43.779,11.246,geonames,Florence|IT|FI,,,,,
+Rimini,44.058,12.565,geonames,Rimini|IT|RN,,,,,
+Cesenatico,44.200,12.399,geonames,Cesenatico|IT|FC,,,,,
+Bologna,44.494,11.339,geonames,Bologna|IT|BO,,,,,
+Plaisance,45.052,9.693,geonames,Piacenza|IT|PC,,,,,GeoNames record has another name
+Turin,45.070,7.687,geonames,Turin|IT|TO,,,,,
+Pinerolo,44.885,7.331,geonames,Pinerolo|IT|TO,,,,,
+Saint-Vulbas,45.8300,5.2800,hand,,Lagnieu|FR|01,45.902,5.344,14,village
+Dijon,47.313,5.014,geonames,Dijon|FR|21,,,,,
+Gevrey-Chambertin,47.226,4.968,geonames,Gevrey-Chambertin|FR|21,,,,,
+Semur-en-Auxois,47.483,4.333,geonames,Semur-en-Auxois|FR|21,,,,,
+Colombey-les-deux-Églises,48.3330,4.8830,hand,,Bar-sur-Aube|FR|10,48.233,4.706,24,village
+Orléans,47.902,1.904,geonames,Orléans|FR|45,,,,,
+Saint-Amand-Montrond,46.723,2.505,geonames,Saint-Amand-Montrond|FR|18,,,,,
+Évaux-les-Bains,46.175,2.485,geonames,Évaux-les-Bains|FR|23,,,,,
+Aurillac,44.925,2.440,geonames,Aurillac|FR|15,,,,,
+Villeneuve-sur-Lot,44.409,0.704,geonames,Villeneuve-sur-Lot|FR|47,,,,,
+Agen,44.202,0.621,geonames,Agen|FR|47,,,,,
+Saint-Lary-Soulan Pla d'Adet,42.8200,0.3100,hand,,Saint-Lary-Soulan|FR|65,42.817,0.322,3,ski area above Saint-Lary
+Gruissan,43.108,3.087,geonames,Gruissan|FR|11,,,,,
+Superdévoluy,44.6768,5.9278,wikipedia,SuperDévoluy,La Roche-des-Arnauds|FR|05,44.562,5.955,18,ski resort
+Barcelonnette,44.387,6.652,geonames,Barcelonnette|FR|04,,,,,
+Isola 2000,44.1867,7.1583,wikipedia,Isola 2000,Saint-Martin-Vésubie|FR|06,44.069,7.256,21,ski resort
+Col de la Couillole,44.1001,7.0230,wikipedia,Col de la Couillole,Saint-Étienne-de-Tinée|FR|06,44.256,6.925,26,pass summit
+Monaco,43.737,7.421,geonames,Monaco|MC|,,,,,
+Lauwin-Planque,50.390,3.045,geonames,Lauwin-Planque|FR|59,,,,,
+Boulogne-sur-Mer,50.725,1.614,geonames,Boulogne-sur-Mer|FR|62,,,,,
+Valenciennes,50.359,3.525,geonames,Valenciennes|FR|59,,,,,
+Rouen,49.443,1.099,geonames,Rouen|FR|76,,,,,
+Caen,49.186,-0.359,geonames,Caen|FR|14,,,,,
+Bayeux,49.277,-0.704,geonames,Bayeux|FR|14,,,,,
+Vire Normandie,48.838,-0.889,geonames,Vire|FR|14,,,,,GeoNames record has another name
+Saint-Malo,48.647,-2.009,geonames,Saint-Malo|FR|35,,,,,
+Saint-Méen-le-Grand,48.190,-2.192,geonames,Saint-Méen-le-Grand|FR|35,,,,,
+Chinon,47.167,0.243,geonames,Chinon|FR|37,,,,,
+Ennezat,45.898,3.223,geonames,Ennezat|FR|63,,,,,
+Le Mont-Dore Puy de Sancy,45.576,2.809,geonames,Mont-Dore|FR|63,,,,,GeoNames record has another name
+Auch,43.646,0.589,geonames,Auch|FR|32,,,,,
+Luchon-Superbagnères,42.7680,0.5770,wikipedia,Superbagnères,Bagnères-de-Luchon|FR|31,42.791,0.593,5,ski resort
+Bollène,44.281,4.749,geonames,Bollène|FR|84,,,,,
+Vif,45.057,5.672,geonames,Vif|FR|38,,,,,
+Courchevel Col de la Loze,45.4050,6.6019,wikipedia,Col de la Loze,Courchevel|FR|73,45.415,6.636,5,pass summit
+La Plagne,45.5064,6.6772,wikipedia,La Plagne,Belle-Plagne|FR|73,45.509,6.707,5,ski resort
+Pontarlier,46.903,6.355,geonames,Pontarlier|FR|25,,,,,
+Mantes-la-Ville,48.974,1.703,geonames,Mantes-la-Ville|FR|78,,,,,
+Barcelona,41.389,2.159,geonames,Barcelona|ES|B,,,,,
+Tarragona,41.119,1.245,geonames,Tarragona|ES|T,,,,,
+Granollers,41.608,2.288,geonames,Granollers|ES|B,,,,,
+Les Angles,42.5783,2.0750,wikipedia,"Les Angles, Pyrénées-Orientales",Font-Romeu-Odeillo-Via|FR|66,42.506,2.04,13,"ski resort village (the GeoNames record of that name in the file is Les Angles, Gard)"
+Gavarnie-Gèdre,42.7890,-0.0190,wikipedia,Gavarnie-Gèdre,Luz-Saint-Sauveur|FR|65,42.872,-0.003,14,commune (longitude sign corrected to west)
+Hagetmau,43.659,-0.592,geonames,Hagetmau|FR|40,,,,,
+Malemort,45.171,1.564,geonames,Malemort-sur-Corrèze|FR|19,,,,,GeoNames record has another name
+Ussel,45.548,2.309,geonames,Ussel|FR|19,,,,,
+Vichy,46.127,3.426,geonames,Vichy|FR|03,,,,,
+Nevers,46.990,3.159,geonames,Nevers|FR|58,,,,,
+Circuit Nevers Magny-Cours,46.8640,3.1630,hand,,Magny-Cours|FR|58,46.883,3.15,5,motor-racing circuit
+Plateau de Solaison,46.0318,6.4220,wikipedia,Col de Solaison,Mont-Saxonnex|FR|74,46.051,6.474,7,pass next to the plateau
+Évian-les-Bains,46.401,6.588,geonames,Évian-les-Bains|FR|74,,,,,
+Thonon-les-Bains,46.370,6.480,geonames,Thonon-les-Bains|FR|74,,,,,
+Voiron,45.365,5.586,geonames,Voiron|FR|38,,,,,
+Thoiry,48.867,1.798,geonames,Thoiry|FR|78,,,,,several GeoNames records share the name; the one in the stage's region
