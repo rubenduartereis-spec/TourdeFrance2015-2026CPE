@@ -171,7 +171,7 @@ pubs = [p for g in ("README.md", "CHANGELOG.md", "LICENSE", "docs/**/*.md", "src
 tel = [p.relative_to(R).as_posix() for p in pubs if re.search(r"(?<![\d.,])(?:\+351[ .-]?)?9[1236]\d[ .-]?\d{3}[ .-]?\d{3}(?![\d.,])", p.read_text(encoding="utf-8", errors="ignore"))]
 ok(not tel, f"privacy: no telephone number (Portuguese mobile pattern) in any of the {len(pubs)} public text files {tel[:3]}")
 dtx = (R / "docs/DECISIONS.md").read_text(encoding="utf-8")
-ok(all(f"| D-{n:02d} |" in dtx for n in range(1, 72)), "the decision register has every ID from D-01 to D-71, none missing")
+ok(all(f"| D-{n:02d} |" in dtx for n in range(1, 73)), "the decision register has every ID from D-01 to D-72, none missing")
 btf = R / "private/banned_terms.txt"
 if btf.exists():
     terms = [re.compile(l.strip(), re.I) for l in btf.read_text(encoding="utf-8").splitlines() if l.strip() and not l.lstrip().startswith("#")]

@@ -12,9 +12,10 @@ from playwright.sync_api import sync_playwright
 R = Path(__file__).resolve().parents[1]; PAGE = R / "dist/cycling-performance-explorer.html"; OUT = R / "docs/img"
 
 
-def save(png, name, colours=160):
-    """Quantised PNG: the page uses few flat colours, so 160 keep it faithful at a fraction of the size."""
-    im = Image.open(io.BytesIO(png)).convert("RGB").quantize(colours, method=Image.Quantize.MEDIANCUT, dither=Image.Dither.NONE)
+def save(png, name):
+    """Full-colour PNG. A 160-colour palette was tried to save space, but the small saturated areas (the green and red jersey swatches, the
+    red polka dots) were merged into the dark blues and came out as dull teal and khaki, so the images no longer matched the page."""
+    im = Image.open(io.BytesIO(png)).convert("RGB")
     im.save(OUT / name, optimize=True); print(f"{name}: {im.size[0]}x{im.size[1]}, {(OUT / name).stat().st_size / 1024:.0f} KB")
 
 
@@ -46,11 +47,11 @@ def main():
         pg = b.new_page(viewport={"width": 390, "height": 844}, device_scale_factor=2)
         pg.goto(PAGE.as_uri()); pg.wait_for_selector(".kpi"); pg.evaluate("document.fonts.ready"); pg.wait_for_timeout(500)
         pg.evaluate("document.querySelector('header').style.position = 'static'")
-        save(pg.screenshot(full_page=True, clip={"x": 0, "y": 0, "width": 390, "height": 1500}), "mobile-390.png", 192)
+        save(pg.screenshot(full_page=True, clip={"x": 0, "y": 0, "width": 390, "height": 1500}), "mobile-390.png")
         pg.close()
         pg = b.new_page(viewport={"width": 1280, "height": 640}, device_scale_factor=1)               # the repository's social preview (GitHub asks for 1280 x 640 px)
         pg.goto(PAGE.as_uri() + "?y=2023&r=jonas-vingegaard,tadej-pogacar"); pg.wait_for_selector(".kpi"); pg.evaluate("document.fonts.ready"); pg.wait_for_timeout(500)
-        save(pg.screenshot(), "social-preview-1280x640.png", 192)
+        save(pg.screenshot(), "social-preview-1280x640.png")
         b.close()
 
 

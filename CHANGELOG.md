@@ -1,5 +1,10 @@
 # Changelog
 
+## v11c, checkpoint 13 (2026-12-30)
+- **Most combative (D-72):** the swatch of the award is now a red race number (an outline with four pins and a number) instead of a page icon that read as a document. The four jersey swatches are unchanged.
+- **Screenshots:** the images in `docs/img/` are saved in full colour again. A 160-colour palette, chosen to save space, had merged the small green and red areas (green jersey, polka dots, most-combative swatch) into the dark blues, so the images showed dull teal and khaki instead of the page's green and red. `tools/make_screenshots.py` no longer quantises.
+- **Tests:** 98 data checks and 230 browser checks (one new: the swatch is a race number at 27 px in a 38 px square).
+
 ## v11b, checkpoint 12 (2026-12-30)
 - **Repository:** the README links the live page, `https://rubenduartereis-spec.github.io/TourdeFrance2015-2026CPE/`, the GitHub Pages address of the repository. The dashboard is unchanged: the built page is byte-identical to v11.
 

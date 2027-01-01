@@ -376,6 +376,9 @@ with sync_playwright() as pw:
     # ---- 3. interaction (fresh page: empty Undo history)
     page.goto(PAGE.as_uri()); page.wait_for_selector(".kpi"); page.evaluate("document.fonts.ready")
     S0 = page.evaluate("JSON.stringify(S)"); win = D["A"]["2026"][0]; ev = page.evaluate
+    # the most-combative swatch is a red race number (a bib with four pins and a number), not a page icon (D-72)
+    bb = ev("(()=>{const s=document.querySelector('.jc .sw.bb'),k=s.querySelector('svg').getBoundingClientRect(),r=s.getBoundingClientRect(),y=document.querySelector('symbol#bib');return [Math.round(r.width),Math.round(r.height),Math.round(k.width),getComputedStyle(s).backgroundColor,y.querySelectorAll('rect').length,y.querySelector('path').getAttribute('d').split('M').length-1,(y.querySelector('text')||{}).textContent||'',document.querySelectorAll('.jc .sw').length]})()")
+    ok(bb[:5] == [38, 38, 27, "rgb(228, 0, 43)", 1] and bb[5] == 4 and bb[6].isdigit() and bb[7] == 5, f"icons: the most-combative swatch is a red race number (outline, four pins, a number) at 27 px in a 38 px square, among 5 award swatches ({bb})")
     ev("document.querySelector('.pb.p0').click()")
     ok(ev("S.sel") == [win] and ev("document.querySelectorAll('.chip').length") == 1 and ev("document.querySelector('#sbn').textContent") == "1 rider · 2026" and ev("!document.querySelector('#ubtn').disabled"), "interaction: clicking the podium winner pins him (chip, count, Undo enabled)")
     ok(ev(f"document.querySelectorAll('[data-r=\"{win}\"].sel').length") >= 3, "interaction: a pinned rider is highlighted in every panel (podium, jersey cards, classification, heatmap, stage strip)")
